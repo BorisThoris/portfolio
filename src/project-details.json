@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-11-17T12:23:58.991Z",
+    "generatedAt": "2026-11-28T19:15:23.894Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -195,6 +195,10 @@
           "version": "^5.0.8"
         },
         {
+          "name": "pixi.js",
+          "version": "8.23.0"
+        },
+        {
           "name": "tone",
           "version": "^15.0.4"
         },
@@ -204,7 +208,7 @@
         },
         {
           "name": "electron",
-          "version": "^42.11.16"
+          "version": "45.4.1"
         },
         {
           "name": "styled-components",
@@ -224,33 +228,33 @@
         "@playwright/test",
         "@testing-library/react"
       ],
-      "dependencyCount": 34,
+      "dependencyCount": 35,
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 7698,
-      "testFiles": 3363,
-      "sourceLines": 1357434,
+      "sourceFiles": 8274,
+      "testFiles": 3592,
+      "sourceLines": 1456919,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 6976
+          "files": 7482
         },
         {
           "directory": "e2e",
-          "files": 278
+          "files": 314
         },
         {
           "directory": "public",
-          "files": 218
+          "files": 222
         },
         {
           "directory": "scripts",
-          "files": 181
+          "files": 202
         },
         {
           "directory": ".",
-          "files": 12
+          "files": 14
         }
       ],
       "hasTests": true,
@@ -258,11 +262,11 @@
       "hasDocs": true
     },
     "git": {
-      "branch": "HEAD",
-      "head": "9dda0d6dc",
-      "lastCommitDate": "2026-11-17T14:21:39+02:00",
-      "lastCommitSubject": "Bound pending beat-load diagnostics and record release preparation",
-      "commitCount": 6238
+      "branch": "main",
+      "head": "1703f8308",
+      "lastCommitDate": "2026-11-28T21:04:40+02:00",
+      "lastCommitSubject": "Merge branch 'studio/merge-3'",
+      "commitCount": 6840
     },
     "scores": {
       "priorityScore": 96,
@@ -314,7 +318,7 @@
   },
   "vyb-chess": {
     "slug": "vyb-chess",
-    "generatedAt": "2026-11-11T19:26:05.178Z",
+    "generatedAt": "2026-11-27T00:55:07.926Z",
     "version": "0.2.0",
     "classification": "web-app",
     "links": {
@@ -396,10 +400,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "9219395",
-      "lastCommitDate": "2026-11-11T20:51:55+02:00",
-      "lastCommitSubject": "Merge pull request #10 from BorisThoris/claude/privacy-policy",
-      "commitCount": 499
+      "head": "9bb40f2",
+      "lastCommitDate": "2026-11-28T19:45:49+02:00",
+      "lastCommitSubject": "Steam draft: store media from the current build (screenshots, lab and replay clips, section headers)",
+      "commitCount": 507
     },
     "scores": {
       "priorityScore": 98,
