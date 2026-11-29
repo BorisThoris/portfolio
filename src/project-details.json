@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-11-28T19:15:23.894Z",
+    "generatedAt": "2026-11-28T22:39:48.546Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8274,
-      "testFiles": 3592,
-      "sourceLines": 1456919,
+      "sourceFiles": 8277,
+      "testFiles": 3594,
+      "sourceLines": 1458422,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7482
+          "files": 7484
         },
         {
           "directory": "e2e",
-          "files": 314
+          "files": 315
         },
         {
           "directory": "public",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "1703f8308",
-      "lastCommitDate": "2026-11-28T21:04:40+02:00",
-      "lastCommitSubject": "Merge branch 'studio/merge-3'",
-      "commitCount": 6840
+      "head": "3877fa83c",
+      "lastCommitDate": "2026-11-29T00:15:39+02:00",
+      "lastCommitSubject": "Take lanes: read the 24px control height from --bb-control-sm (lint:geometry back under 197)",
+      "commitCount": 6855
     },
     "scores": {
       "priorityScore": 96,
