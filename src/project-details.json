@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-11-28T22:39:48.546Z",
+    "generatedAt": "2026-11-29T16:03:35.968Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8277,
-      "testFiles": 3594,
-      "sourceLines": 1458422,
+      "sourceFiles": 8290,
+      "testFiles": 3600,
+      "sourceLines": 1459667,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7484
+          "files": 7497
         },
         {
           "directory": "e2e",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "3877fa83c",
-      "lastCommitDate": "2026-11-29T00:15:39+02:00",
-      "lastCommitSubject": "Take lanes: read the 24px control height from --bb-control-sm (lint:geometry back under 197)",
-      "commitCount": 6855
+      "head": "68c98dc43ee",
+      "lastCommitDate": "2026-11-29T16:04:42Z",
+      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
+      "commitCount": 6874
     },
     "scores": {
       "priorityScore": 96,
@@ -283,35 +283,35 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 153528
+        "bytes": 152410
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 140319
+        "bytes": 142484
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 125309
+        "bytes": 127015
       },
       {
         "profile": "mobile",
         "path": "/project-shots/bbeats/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 44199
+        "bytes": 45858
       },
       {
         "profile": "og",
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 109624
+        "bytes": 117330
       }
     ],
     "source": "BorisThoris/BBeats@main"
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-11-13T23:19:27.176Z",
+    "generatedAt": "2026-11-29T16:31:41.166Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -531,7 +531,7 @@
         },
         {
           "name": "electron",
-          "version": "41.10.7"
+          "version": "42.11.16"
         },
         {
           "name": "typescript",
@@ -551,21 +551,21 @@
       "devDependencyCount": 47
     },
     "metrics": {
-      "sourceFiles": 1595,
-      "testFiles": 690,
-      "sourceLines": 244319,
+      "sourceFiles": 1656,
+      "testFiles": 713,
+      "sourceLines": 252921,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1389
+          "files": 1437
         },
         {
           "directory": "scripts",
-          "files": 103
+          "files": 109
         },
         {
           "directory": "e2e",
-          "files": 80
+          "files": 84
         },
         {
           "directory": "packages",
@@ -573,7 +573,7 @@
         },
         {
           "directory": ".",
-          "files": 5
+          "files": 7
         }
       ],
       "hasTests": true,
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "9c8e3e7f",
-      "lastCommitDate": "2026-11-13T22:20:54+02:00",
-      "lastCommitSubject": "Refresh the repo model after merging main",
-      "commitCount": 2757
+      "head": "98ac7fbc",
+      "lastCommitDate": "2026-11-29T14:34:04+02:00",
+      "lastCommitSubject": "Refresh the repo model",
+      "commitCount": 2866
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 106945
+        "bytes": 103821
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 104307
+        "bytes": 101870
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 123424
+        "bytes": 88355
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58622
+        "bytes": 58706
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 89949
+        "bytes": 86988
       }
     ],
     "trailers": [
