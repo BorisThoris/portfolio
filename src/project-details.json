@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-11-29T16:03:35.968Z",
+    "generatedAt": "2026-11-30T00:20:00.724Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8290,
-      "testFiles": 3600,
-      "sourceLines": 1459667,
+      "sourceFiles": 8301,
+      "testFiles": 3604,
+      "sourceLines": 1461454,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7497
+          "files": 7508
         },
         {
           "directory": "e2e",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "68c98dc43ee",
-      "lastCommitDate": "2026-11-29T16:04:42Z",
-      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
-      "commitCount": 6874
+      "head": "057d847a7",
+      "lastCommitDate": "2026-11-30T01:56:14+02:00",
+      "lastCommitSubject": "Editor zone: only the open tab names its target; a narrow strip shows the others as icons",
+      "commitCount": 6881
     },
     "scores": {
       "priorityScore": 96,
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-11-29T16:31:41.166Z",
+    "generatedAt": "2026-11-29T20:32:57.143Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 47
     },
     "metrics": {
-      "sourceFiles": 1656,
-      "testFiles": 713,
-      "sourceLines": 252921,
+      "sourceFiles": 1658,
+      "testFiles": 714,
+      "sourceLines": 253833,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1437
+          "files": 1439
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "98ac7fbc",
-      "lastCommitDate": "2026-11-29T14:34:04+02:00",
-      "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 2866
+      "head": "04ba709c",
+      "lastCommitDate": "2026-11-29T22:23:40+02:00",
+      "lastCommitSubject": "Refresh the repo model after merging main",
+      "commitCount": 2886
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103821
+        "bytes": 103800
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101870
+        "bytes": 101669
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88355
+        "bytes": 88520
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58706
+        "bytes": 58667
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86988
+        "bytes": 87002
       }
     ],
     "trailers": [
