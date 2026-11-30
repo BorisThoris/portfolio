@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-11-30T00:20:00.724Z",
+    "generatedAt": "2026-11-30T02:14:49.745Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -234,7 +234,7 @@
     "metrics": {
       "sourceFiles": 8301,
       "testFiles": 3604,
-      "sourceLines": 1461454,
+      "sourceLines": 1461590,
       "largestDirectories": [
         {
           "directory": "src",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "057d847a7",
-      "lastCommitDate": "2026-11-30T01:56:14+02:00",
-      "lastCommitSubject": "Editor zone: only the open tab names its target; a narrow strip shows the others as icons",
-      "commitCount": 6881
+      "head": "779fe8ed6aa",
+      "lastCommitDate": "2026-11-30T03:51:55+02:00",
+      "lastCommitSubject": "Session view: a sample dragged from the browser onto a slot is an audio clip",
+      "commitCount": 6883
     },
     "scores": {
       "priorityScore": 96,
@@ -283,14 +283,14 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 152410
+        "bytes": 152413
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142484
+        "bytes": 142485
       },
       {
         "profile": "full",
