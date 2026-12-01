@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-11-30T02:14:49.745Z",
+    "generatedAt": "2026-11-30T23:41:16.245Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -234,7 +234,7 @@
     "metrics": {
       "sourceFiles": 8301,
       "testFiles": 3604,
-      "sourceLines": 1461590,
+      "sourceLines": 1461856,
       "largestDirectories": [
         {
           "directory": "src",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "779fe8ed6aa",
-      "lastCommitDate": "2026-11-30T03:51:55+02:00",
-      "lastCommitSubject": "Session view: a sample dragged from the browser onto a slot is an audio clip",
-      "commitCount": 6883
+      "head": "c786b6a6c",
+      "lastCommitDate": "2026-12-01T01:23:04+02:00",
+      "lastCommitSubject": "Record to Arrangement keeps each pass over a looped range, the later one on top, as Live's does",
+      "commitCount": 6891
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 152413
+        "bytes": 152410
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142485
+        "bytes": 142484
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 127015
+        "bytes": 127012
       },
       {
         "profile": "mobile",
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-11-29T20:32:57.143Z",
+    "generatedAt": "2026-11-30T18:11:55.371Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 47
     },
     "metrics": {
-      "sourceFiles": 1658,
-      "testFiles": 714,
-      "sourceLines": 253833,
+      "sourceFiles": 1669,
+      "testFiles": 719,
+      "sourceLines": 256530,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1439
+          "files": 1450
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "04ba709c",
-      "lastCommitDate": "2026-11-29T22:23:40+02:00",
-      "lastCommitSubject": "Refresh the repo model after merging main",
-      "commitCount": 2886
+      "head": "a1b9433d",
+      "lastCommitDate": "2026-11-30T20:02:15+02:00",
+      "lastCommitSubject": "Refresh the repo model after merging main into rules 114",
+      "commitCount": 2915
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103800
+        "bytes": 104052
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101669
+        "bytes": 101800
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88520
+        "bytes": 88359
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58667
+        "bytes": 58696
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 87002
+        "bytes": 87011
       }
     ],
     "trailers": [
