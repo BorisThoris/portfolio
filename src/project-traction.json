@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "note": "Nexus Mods and YouTube figures are recounted automatically once a day from their public APIs; itch.io and Reddit figures when their APIs answer. Each figure keeps the date it was last confirmed. YouTube counts above a thousand are rounded.",
   "summary": {
     "title": "Mods people actually downloaded.",
     "lede": "Since October I have been releasing PC game mods: real crash damage and first-person cameras for games from the 2000s. These are the counts so far, from the platforms themselves.",
     "stats": [
       {
-        "value": "944",
+        "value": "969",
         "label": "downloads on Nexus Mods across 14 mods",
         "source": {
           "type": "nexus",
@@ -16,12 +16,12 @@
         "template": "downloads on Nexus Mods across {count} mods",
         "counts": {
           "value": {
-            "value": 944,
+            "value": 969,
             "count": 14,
-            "checked": "2026-12-01"
+            "checked": "2026-12-02"
           }
         },
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
       {
         "value": "9.7K",
@@ -314,8 +314,8 @@
           "checked": "2026-12-01"
         },
         {
-          "value": "413",
-          "label": "Nexus downloads across the five games (Most Wanted: 268)",
+          "value": "425",
+          "label": "Nexus downloads across the five games (Most Wanted: 275)",
           "url": "https://www.nexusmods.com/needforspeedmostwanted2005/mods/349",
           "source": {
             "type": "nexus",
@@ -360,17 +360,17 @@
           },
           "counts": {
             "value": {
-              "value": 413,
+              "value": 425,
               "count": 5,
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "mw": {
-              "value": 268,
+              "value": 275,
               "count": 1,
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             }
           },
-          "checked": "2026-12-01"
+          "checked": "2026-12-02"
         },
         {
           "value": "1,193",
@@ -577,7 +577,7 @@
           "checked": "2026-12-01"
         },
         {
-          "value": "210",
+          "value": "213",
           "label": "Nexus downloads across the five mods (Hit & Run First Person: 78)",
           "url": "https://www.nexusmods.com/thesimpsonshitandrun/mods/67",
           "source": {
@@ -623,17 +623,17 @@
           },
           "counts": {
             "value": {
-              "value": 210,
+              "value": 213,
               "count": 5,
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "shar": {
               "value": 78,
               "count": 1,
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             }
           },
-          "checked": "2026-12-01"
+          "checked": "2026-12-02"
         }
       ],
       "links": [
@@ -670,10 +670,10 @@
       "headlineUnit": "upvotes on r/driver"
     },
     "gta-sa-mod": {
-      "headline": "287 Nexus downloads",
+      "headline": "297 Nexus downloads",
       "stats": [
         {
-          "value": "287",
+          "value": "297",
           "label": "Nexus downloads of Personal Fleet",
           "url": "https://www.nexusmods.com/gtasanandreas/mods/3106",
           "source": {
@@ -689,12 +689,12 @@
           },
           "counts": {
             "value": {
-              "value": 287,
+              "value": 297,
               "count": 1,
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             }
           },
-          "checked": "2026-12-01"
+          "checked": "2026-12-02"
         },
         {
           "value": "38",
@@ -760,10 +760,10 @@
             "value": {
               "value": 34,
               "count": 1,
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             }
           },
-          "checked": "2026-12-01"
+          "checked": "2026-12-02"
         }
       ],
       "links": [

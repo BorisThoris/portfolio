@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-11-30T23:41:16.245Z",
+    "generatedAt": "2026-12-02T01:28:11.455Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8301,
-      "testFiles": 3604,
-      "sourceLines": 1461856,
+      "sourceFiles": 8328,
+      "testFiles": 3619,
+      "sourceLines": 1466721,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7508
+          "files": 7531
         },
         {
           "directory": "e2e",
-          "files": 315
+          "files": 318
         },
         {
           "directory": "public",
@@ -250,7 +250,7 @@
         },
         {
           "directory": "scripts",
-          "files": 202
+          "files": 203
         },
         {
           "directory": ".",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "c786b6a6c",
-      "lastCommitDate": "2026-12-01T01:23:04+02:00",
-      "lastCommitSubject": "Record to Arrangement keeps each pass over a looped range, the later one on top, as Live's does",
-      "commitCount": 6891
+      "head": "b1212197887",
+      "lastCommitDate": "2026-12-02T03:13:10+02:00",
+      "lastCommitSubject": "Editor visual fixtures hide the engine's load figure, which changed from run to run",
+      "commitCount": 6930
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 152410
+        "bytes": 152322
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142484
+        "bytes": 142379
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 127012
+        "bytes": 126938
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 117330
+        "bytes": 117240
       }
     ],
     "source": "BorisThoris/BBeats@main"
