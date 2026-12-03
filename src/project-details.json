@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-02T01:28:11.455Z",
+    "generatedAt": "2026-12-03T13:36:11.268Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8328,
-      "testFiles": 3619,
-      "sourceLines": 1466721,
+      "sourceFiles": 8463,
+      "testFiles": 3662,
+      "sourceLines": 1478986,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7531
+          "files": 7649
         },
         {
           "directory": "e2e",
@@ -250,7 +250,7 @@
         },
         {
           "directory": "scripts",
-          "files": 203
+          "files": 220
         },
         {
           "directory": ".",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "b1212197887",
-      "lastCommitDate": "2026-12-02T03:13:10+02:00",
-      "lastCommitSubject": "Editor visual fixtures hide the engine's load figure, which changed from run to run",
-      "commitCount": 6930
+      "head": "64212a7fc5",
+      "lastCommitDate": "2026-12-03T15:36:34+02:00",
+      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
+      "commitCount": 7008
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 152322
+        "bytes": 152318
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142379
+        "bytes": 142386
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 126938
+        "bytes": 126934
       },
       {
         "profile": "mobile",
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-11-30T18:11:55.371Z",
+    "generatedAt": "2026-12-03T16:56:56.404Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -548,24 +548,24 @@
         "@testing-library/react"
       ],
       "dependencyCount": 15,
-      "devDependencyCount": 47
+      "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1669,
-      "testFiles": 719,
-      "sourceLines": 256530,
+      "sourceFiles": 1849,
+      "testFiles": 733,
+      "sourceLines": 272424,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1450
+          "files": 1615
         },
         {
           "directory": "scripts",
-          "files": 109
+          "files": 122
         },
         {
           "directory": "e2e",
-          "files": 84
+          "files": 86
         },
         {
           "directory": "packages",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "a1b9433d",
-      "lastCommitDate": "2026-11-30T20:02:15+02:00",
-      "lastCommitSubject": "Refresh the repo model after merging main into rules 114",
-      "commitCount": 2915
+      "head": "9bcf3f2a",
+      "lastCommitDate": "2026-12-03T18:44:42+02:00",
+      "lastCommitSubject": "Refresh the repo model after merging main",
+      "commitCount": 3016
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 104052
+        "bytes": 104032
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101800
+        "bytes": 101600
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88359
+        "bytes": 88397
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58696
+        "bytes": 58739
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 87011
+        "bytes": 86937
       }
     ],
     "trailers": [
