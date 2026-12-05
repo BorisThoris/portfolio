@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-05T00:03:13.508Z",
+    "generatedAt": "2026-12-05T01:52:13.244Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -234,7 +234,7 @@
     "metrics": {
       "sourceFiles": 8485,
       "testFiles": 3670,
-      "sourceLines": 1481687,
+      "sourceLines": 1481800,
       "largestDirectories": [
         {
           "directory": "src",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "ea5f8efd2f",
-      "lastCommitDate": "2026-12-05T01:55:49+02:00",
-      "lastCommitSubject": "Touch coverage ledger records the six persistence backup methods (TASK-1869/1870)",
-      "commitCount": 7036
+      "head": "4b1a406522",
+      "lastCommitDate": "2026-12-05T01:53:28+00:00",
+      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
+      "commitCount": 7053
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 152324
+        "bytes": 152459
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142390
+        "bytes": 142523
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 126938
+        "bytes": 127181
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 117240
+        "bytes": 117109
       }
     ],
     "source": "BorisThoris/BBeats@main"
