@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-04T18:58:16.435Z",
+    "generatedAt": "2026-12-05T00:03:13.508Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8469,
-      "testFiles": 3665,
-      "sourceLines": 1479560,
+      "sourceFiles": 8485,
+      "testFiles": 3670,
+      "sourceLines": 1481687,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7655
+          "files": 7670
         },
         {
           "directory": "e2e",
-          "files": 318
+          "files": 319
         },
         {
           "directory": "public",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "197d86dc2",
-      "lastCommitDate": "2026-12-04T18:59:27+00:00",
-      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
-      "commitCount": 7029
+      "head": "ea5f8efd2f",
+      "lastCommitDate": "2026-12-05T01:55:49+02:00",
+      "lastCommitSubject": "Touch coverage ledger records the six persistence backup methods (TASK-1869/1870)",
+      "commitCount": 7036
     },
     "scores": {
       "priorityScore": 96,
@@ -283,7 +283,7 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 152318
+        "bytes": 152324
       },
       {
         "profile": "desktop",
@@ -297,7 +297,7 @@
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 126939
+        "bytes": 126938
       },
       {
         "profile": "mobile",
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-04T15:23:11.515Z",
+    "generatedAt": "2026-12-05T00:44:28.419Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,21 +551,21 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1856,
-      "testFiles": 735,
-      "sourceLines": 273985,
+      "sourceFiles": 1876,
+      "testFiles": 741,
+      "sourceLines": 277310,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1619
+          "files": 1634
         },
         {
           "directory": "scripts",
-          "files": 122
+          "files": 125
         },
         {
           "directory": "e2e",
-          "files": 89
+          "files": 91
         },
         {
           "directory": "packages",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "c681fee8",
-      "lastCommitDate": "2026-12-04T17:13:05+02:00",
+      "head": "7bc657cc",
+      "lastCommitDate": "2026-12-05T02:34:38+02:00",
       "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3049
+      "commitCount": 3085
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 104104
+        "bytes": 103855
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101714
+        "bytes": 101726
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88360
+        "bytes": 88377
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58712
+        "bytes": 58680
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86973
+        "bytes": 86936
       }
     ],
     "trailers": [
