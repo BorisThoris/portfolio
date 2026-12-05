@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-05T01:52:13.244Z",
+    "generatedAt": "2026-12-05T18:46:41.790Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8485,
-      "testFiles": 3670,
-      "sourceLines": 1481800,
+      "sourceFiles": 8488,
+      "testFiles": 3672,
+      "sourceLines": 1482378,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7670
+          "files": 7673
         },
         {
           "directory": "e2e",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "4b1a406522",
-      "lastCommitDate": "2026-12-05T01:53:28+00:00",
-      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
-      "commitCount": 7053
+      "head": "74b446514c0",
+      "lastCommitDate": "2026-12-05T20:36:00+02:00",
+      "lastCommitSubject": "TASK-1874: the audio and undo items, investigated and fixed",
+      "commitCount": 7063
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 152459
+        "bytes": 152453
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142523
+        "bytes": 142527
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 127181
+        "bytes": 127184
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 117109
+        "bytes": 117107
       }
     ],
     "source": "BorisThoris/BBeats@main"
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-05T00:44:28.419Z",
+    "generatedAt": "2026-12-05T16:57:00.108Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1876,
-      "testFiles": 741,
-      "sourceLines": 277310,
+      "sourceFiles": 1877,
+      "testFiles": 742,
+      "sourceLines": 277993,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1634
+          "files": 1635
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "7bc657cc",
-      "lastCommitDate": "2026-12-05T02:34:38+02:00",
-      "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3085
+      "head": "2edbc63b",
+      "lastCommitDate": "2026-12-05T18:47:32+02:00",
+      "lastCommitSubject": "Regen: repo model and system diagrams",
+      "commitCount": 3108
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103855
+        "bytes": 103966
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101726
+        "bytes": 101783
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88377
+        "bytes": 88387
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58680
+        "bytes": 58746
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86936
+        "bytes": 87006
       }
     ],
     "trailers": [
