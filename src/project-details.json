@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "d115d99914c",
-      "lastCommitDate": "2026-12-06T03:54:58+02:00",
-      "lastCommitSubject": "agent:check runs CI's node-access budget on the changed test files",
-      "commitCount": 7095
+      "head": "9f9e859a234",
+      "lastCommitDate": "2026-12-06T15:57:38+02:00",
+      "lastCommitSubject": "EPIC-054: market-leader feature gaps, filed for after the release (TASK-1876 to 1885)",
+      "commitCount": 7097
     },
     "scores": {
       "priorityScore": 96,
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-06T02:52:47.497Z",
+    "generatedAt": "2026-12-06T17:19:58.977Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,21 +551,21 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1884,
-      "testFiles": 746,
-      "sourceLines": 279389,
+      "sourceFiles": 1896,
+      "testFiles": 750,
+      "sourceLines": 281325,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1639
+          "files": 1648
         },
         {
           "directory": "scripts",
-          "files": 127
+          "files": 128
         },
         {
           "directory": "e2e",
-          "files": 92
+          "files": 94
         },
         {
           "directory": "packages",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "6da3c686",
-      "lastCommitDate": "2026-12-06T02:40:49Z",
-      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
-      "commitCount": 3150
+      "head": "5a6477b9",
+      "lastCommitDate": "2026-12-06T19:00:38+02:00",
+      "lastCommitSubject": "Refresh the repo model",
+      "commitCount": 3170
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 104035
+        "bytes": 103894
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101766
+        "bytes": 101622
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88459
+        "bytes": 88514
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58683
+        "bytes": 58682
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 87072
+        "bytes": 86952
       }
     ],
     "trailers": [
