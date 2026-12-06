@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-06T00:44:45.061Z",
+    "generatedAt": "2026-12-06T02:08:02.650Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -234,7 +234,7 @@
     "metrics": {
       "sourceFiles": 8508,
       "testFiles": 3679,
-      "sourceLines": 1484819,
+      "sourceLines": 1484864,
       "largestDirectories": [
         {
           "directory": "src",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "acd21f8450c",
-      "lastCommitDate": "2026-12-06T02:14:58+02:00",
-      "lastCommitSubject": "Tablet visual baselines re-recorded after this week's intended UI changes (run 47582481047)",
-      "commitCount": 7093
+      "head": "d115d99914c",
+      "lastCommitDate": "2026-12-06T03:54:58+02:00",
+      "lastCommitSubject": "agent:check runs CI's node-access budget on the changed test files",
+      "commitCount": 7095
     },
     "scores": {
       "priorityScore": 96,
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-05T21:27:41.247Z",
+    "generatedAt": "2026-12-06T02:52:47.497Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,21 +551,21 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1877,
-      "testFiles": 742,
-      "sourceLines": 278158,
+      "sourceFiles": 1884,
+      "testFiles": 746,
+      "sourceLines": 279389,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1635
+          "files": 1639
         },
         {
           "directory": "scripts",
-          "files": 125
+          "files": 127
         },
         {
           "directory": "e2e",
-          "files": 91
+          "files": 92
         },
         {
           "directory": "packages",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "b8a10142",
-      "lastCommitDate": "2026-12-05T23:18:33+02:00",
-      "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3117
+      "head": "6da3c686",
+      "lastCommitDate": "2026-12-06T02:40:49Z",
+      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
+      "commitCount": 3150
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103788
+        "bytes": 104035
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101632
+        "bytes": 101766
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88410
+        "bytes": 88459
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58663
+        "bytes": 58683
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86941
+        "bytes": 87072
       }
     ],
     "trailers": [
