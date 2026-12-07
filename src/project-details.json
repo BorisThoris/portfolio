@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-06T02:08:02.650Z",
+    "generatedAt": "2026-12-06T22:35:45.635Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8508,
-      "testFiles": 3679,
-      "sourceLines": 1484864,
+      "sourceFiles": 8524,
+      "testFiles": 3687,
+      "sourceLines": 1486871,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7693
+          "files": 7705
         },
         {
           "directory": "e2e",
-          "files": 319
+          "files": 320
         },
         {
           "directory": "public",
@@ -250,7 +250,7 @@
         },
         {
           "directory": "scripts",
-          "files": 220
+          "files": 221
         },
         {
           "directory": ".",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "9f9e859a234",
-      "lastCommitDate": "2026-12-06T15:57:38+02:00",
-      "lastCommitSubject": "EPIC-054: market-leader feature gaps, filed for after the release (TASK-1876 to 1885)",
-      "commitCount": 7097
+      "head": "7357aabe77",
+      "lastCommitDate": "2026-12-07T00:24:38+02:00",
+      "lastCommitSubject": "Close six Rack and Mixer nightly spec tasks on Nightly 47643754017 evidence; claim TASK-1646 (grip covered)",
+      "commitCount": 7145
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 151830
+        "bytes": 151834
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 141718
+        "bytes": 141722
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 126460
+        "bytes": 126458
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 120987
+        "bytes": 120985
       }
     ],
     "source": "BorisThoris/BBeats@main"
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-06T17:19:58.977Z",
+    "generatedAt": "2026-12-06T22:55:21.917Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1896,
+      "sourceFiles": 1897,
       "testFiles": 750,
-      "sourceLines": 281325,
+      "sourceLines": 281361,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1648
+          "files": 1649
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "5a6477b9",
-      "lastCommitDate": "2026-12-06T19:00:38+02:00",
+      "head": "bbce1e44",
+      "lastCommitDate": "2026-12-07T00:41:59+02:00",
       "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3170
+      "commitCount": 3178
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103894
+        "bytes": 104017
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101622
+        "bytes": 101815
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88514
+        "bytes": 88267
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58682
+        "bytes": 58704
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86952
+        "bytes": 86906
       }
     ],
     "trailers": [

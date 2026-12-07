@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-07",
   "note": "Nexus Mods and YouTube figures are recounted automatically once a day from their public APIs; itch.io and Reddit figures when their APIs answer. Each figure keeps the date it was last confirmed. YouTube counts above a thousand are rounded.",
   "summary": {
     "title": "Mods people actually downloaded.",
     "lede": "Since October I have been releasing PC game mods: real crash damage and first-person cameras for games from the 2000s. These are the counts so far, from the platforms themselves.",
     "stats": [
       {
-        "value": "1,072",
+        "value": "1,110",
         "label": "downloads on Nexus Mods across 14 mods",
         "source": {
           "type": "nexus",
@@ -16,12 +16,12 @@
         "template": "downloads on Nexus Mods across {count} mods",
         "counts": {
           "value": {
-            "value": 1072,
+            "value": 1110,
             "count": 14,
-            "checked": "2026-12-06"
+            "checked": "2026-12-07"
           }
         },
-        "checked": "2026-12-06"
+        "checked": "2026-12-07"
       },
       {
         "value": "10.3K",
@@ -50,23 +50,23 @@
         },
         "counts": {
           "value": {
-            "value": 10256,
+            "value": 10348,
             "known": {
-              "4-6-hNEtwwQ": 400,
-              "ep-ievKrJcE": 550,
-              "0dDv0iSMMjE": 1436,
-              "ijG2ohXj3T4": 2193,
-              "GmHsk_AN90w": 2359,
-              "KrBGs7qC9HQ": 777,
-              "Ml9S1rs-Ojw": 244,
-              "s71bntM9TgA": 110,
-              "zmS1hgDq2V4": 151,
-              "SWch0aE6Kg8": 144,
-              "OjZO3vWzLWs": 774,
-              "kv9D2xI_BMg": 780,
+              "4-6-hNEtwwQ": 412,
+              "ep-ievKrJcE": 554,
+              "0dDv0iSMMjE": 1437,
+              "ijG2ohXj3T4": 2209,
+              "GmHsk_AN90w": 2383,
+              "KrBGs7qC9HQ": 789,
+              "Ml9S1rs-Ojw": 248,
+              "s71bntM9TgA": 111,
+              "zmS1hgDq2V4": 152,
+              "SWch0aE6Kg8": 146,
+              "OjZO3vWzLWs": 784,
+              "kv9D2xI_BMg": 783,
               "MUwfYjgVhqU": 120,
-              "fyOQR8czrdc": 152,
-              "u4Tvq6f6YtE": 66,
+              "fyOQR8czrdc": 153,
+              "u4Tvq6f6YtE": 67,
               "uZNwVSXWy3Y": 30,
               "Tzt0gsdY55o": 83,
               "-v-D8zpNiTE": 501,
@@ -102,15 +102,16 @@
               "bE57wChcvug": 10,
               "kaapyMvXdCk": 4,
               "n7i_OcVioJo": 6,
-              "6L2KIEAzFrQ": 3,
+              "6L2KIEAzFrQ": 6,
               "VjrZFPngDY8": 2,
-              "xMEhi0wEc4s": 16,
-              "OUzzQwFVkvI": 5
+              "xMEhi0wEc4s": 17,
+              "OUzzQwFVkvI": 5,
+              "n_jfzyriYTI": 2
             },
-            "checked": "2026-12-06"
+            "checked": "2026-12-07"
           }
         },
-        "checked": "2026-12-06"
+        "checked": "2026-12-07"
       },
       {
         "value": "250",
@@ -212,7 +213,7 @@
           "checked": "2026-11-11"
         },
         {
-          "value": "6.9K",
+          "value": "7K",
           "label": "views across five NFS trailers on YouTube (Carbon 1.0 trailer: 2.2K)",
           "url": "https://www.youtube.com/watch?v=ijG2ohXj3T4",
           "source": {
@@ -240,13 +241,13 @@
           },
           "counts": {
             "value": {
-              "value": 6938,
+              "value": 6995,
               "known": {
-                "4-6-hNEtwwQ": 400,
-                "ep-ievKrJcE": 550,
-                "0dDv0iSMMjE": 1436,
-                "ijG2ohXj3T4": 2193,
-                "GmHsk_AN90w": 2359,
+                "4-6-hNEtwwQ": 412,
+                "ep-ievKrJcE": 554,
+                "0dDv0iSMMjE": 1437,
+                "ijG2ohXj3T4": 2209,
+                "GmHsk_AN90w": 2383,
                 "uZNwVSXWy3Y": 30,
                 "Tzt0gsdY55o": 83,
                 "-v-D8zpNiTE": 501,
@@ -283,17 +284,18 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             },
             "carbon": {
-              "value": 2193,
+              "value": 2209,
               "known": {
-                "ijG2ohXj3T4": 2193,
+                "ijG2ohXj3T4": 2209,
                 "BTOwCtZELyA": 2,
                 "UqCAzIzCzdU": 3,
                 "MPd2KdlWYj4": 7,
@@ -318,19 +320,20 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
-          "value": "457",
-          "label": "Nexus downloads across the five games (Most Wanted: 294)",
+          "value": "464",
+          "label": "Nexus downloads across the five games (Most Wanted: 299)",
           "url": "https://www.nexusmods.com/needforspeedmostwanted2005/mods/349",
           "source": {
             "type": "nexus",
@@ -375,17 +378,17 @@
           },
           "counts": {
             "value": {
-              "value": 457,
+              "value": 464,
               "count": 5,
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             },
             "mw": {
-              "value": 294,
+              "value": 299,
               "count": 1,
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
           "value": "1,193",
@@ -498,7 +501,7 @@
         },
         {
           "value": "1.9K",
-          "label": "views across the first-person trailers on YouTube (Hit & Run: 780)",
+          "label": "views across the first-person trailers on YouTube (Hit & Run: 783)",
           "url": "https://www.youtube.com/watch?v=kv9D2xI_BMg",
           "source": {
             "type": "youtube",
@@ -525,13 +528,13 @@
           },
           "counts": {
             "value": {
-              "value": 1892,
+              "value": 1907,
               "known": {
-                "OjZO3vWzLWs": 774,
-                "kv9D2xI_BMg": 780,
+                "OjZO3vWzLWs": 784,
+                "kv9D2xI_BMg": 783,
                 "MUwfYjgVhqU": 120,
-                "fyOQR8czrdc": 152,
-                "u4Tvq6f6YtE": 66,
+                "fyOQR8czrdc": 153,
+                "u4Tvq6f6YtE": 67,
                 "BTOwCtZELyA": 2,
                 "UqCAzIzCzdU": 3,
                 "MPd2KdlWYj4": 7,
@@ -556,17 +559,18 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             },
             "shar": {
-              "value": 780,
+              "value": 783,
               "known": {
-                "kv9D2xI_BMg": 780,
+                "kv9D2xI_BMg": 783,
                 "BTOwCtZELyA": 2,
                 "UqCAzIzCzdU": 3,
                 "MPd2KdlWYj4": 7,
@@ -591,19 +595,20 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
-          "value": "227",
-          "label": "Nexus downloads across the five mods (Hit & Run First Person: 85)",
+          "value": "233",
+          "label": "Nexus downloads across the five mods (Hit & Run First Person: 88)",
           "url": "https://www.nexusmods.com/thesimpsonshitandrun/mods/67",
           "source": {
             "type": "nexus",
@@ -648,17 +653,17 @@
           },
           "counts": {
             "value": {
-              "value": 227,
+              "value": 233,
               "count": 5,
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             },
             "shar": {
-              "value": 85,
+              "value": 88,
               "count": 1,
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ],
       "links": [
@@ -695,10 +700,10 @@
       "headlineUnit": "upvotes on r/driver"
     },
     "gta-sa-mod": {
-      "headline": "320 Nexus downloads",
+      "headline": "327 Nexus downloads",
       "stats": [
         {
-          "value": "320",
+          "value": "327",
           "label": "Nexus downloads of Personal Fleet",
           "url": "https://www.nexusmods.com/gtasanandreas/mods/3106",
           "source": {
@@ -714,12 +719,12 @@
           },
           "counts": {
             "value": {
-              "value": 320,
+              "value": 327,
               "count": 1,
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
           "value": "38",
@@ -785,10 +790,10 @@
             "value": {
               "value": 35,
               "count": 1,
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ],
       "links": [
@@ -864,15 +869,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ],
       "links": [
@@ -948,15 +954,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ],
       "links": [
@@ -982,9 +989,9 @@
           },
           "counts": {
             "value": {
-              "value": 1070,
+              "value": 1071,
               "known": {
-                "ZP736LfwFbs": 1070,
+                "ZP736LfwFbs": 1071,
                 "BTOwCtZELyA": 2,
                 "UqCAzIzCzdU": 3,
                 "MPd2KdlWYj4": 7,
@@ -1009,15 +1016,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
           "value": "51",
@@ -1096,15 +1104,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
           "value": "46",
@@ -1182,15 +1191,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
           "value": "91",
@@ -1263,15 +1273,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ]
     },
@@ -1334,15 +1345,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         }
       ]
     },
@@ -1403,15 +1415,16 @@
                 "bE57wChcvug": 10,
                 "kaapyMvXdCk": 4,
                 "n7i_OcVioJo": 6,
-                "6L2KIEAzFrQ": 3,
+                "6L2KIEAzFrQ": 6,
                 "VjrZFPngDY8": 2,
-                "xMEhi0wEc4s": 16,
-                "OUzzQwFVkvI": 5
+                "xMEhi0wEc4s": 17,
+                "OUzzQwFVkvI": 5,
+                "n_jfzyriYTI": 2
               },
-              "checked": "2026-12-06"
+              "checked": "2026-12-07"
             }
           },
-          "checked": "2026-12-06"
+          "checked": "2026-12-07"
         },
         {
           "value": "50",
