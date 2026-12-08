@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-07T21:57:23.149Z",
+    "generatedAt": "2026-12-07T23:00:06.584Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -234,7 +234,7 @@
     "metrics": {
       "sourceFiles": 8558,
       "testFiles": 3704,
-      "sourceLines": 1489655,
+      "sourceLines": 1489697,
       "largestDirectories": [
         {
           "directory": "src",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "8c26827d951",
-      "lastCommitDate": "2026-12-07T23:28:03+02:00",
-      "lastCommitSubject": "Regenerate task views for TASK-2010/2011/2012",
-      "commitCount": 7342
+      "head": "68a7b7309fa",
+      "lastCommitDate": "2026-12-08T00:18:07+02:00",
+      "lastCommitSubject": "Studio About & licences: shell keys stay quiet while it is open, focus returns, notices keep their lines (TASK-1920)",
+      "commitCount": 7344
     },
     "scores": {
       "priorityScore": 96,
@@ -290,14 +290,14 @@
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139873
+        "bytes": 139872
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124827
+        "bytes": 124828
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 119143
+        "bytes": 119144
       }
     ],
     "source": "BorisThoris/BBeats@main"
