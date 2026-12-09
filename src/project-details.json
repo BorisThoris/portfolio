@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-08T16:07:59.217Z",
+    "generatedAt": "2026-12-09T00:34:26.439Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -234,7 +234,7 @@
     "metrics": {
       "sourceFiles": 8579,
       "testFiles": 3715,
-      "sourceLines": 1491961,
+      "sourceLines": 1492278,
       "largestDirectories": [
         {
           "directory": "src",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "164d84692ac",
-      "lastCommitDate": "2026-12-08T17:24:45+02:00",
-      "lastCommitSubject": "Deleting a beat that has kept versions says the versions stay; a spec drives Delete, Restore and Duplicate on the real library (TASK-2082, TASK-2088)",
-      "commitCount": 7373
+      "head": "e51d3f2ec83",
+      "lastCommitDate": "2026-12-09T03:44:37+02:00",
+      "lastCommitSubject": "Close TASK-2081..2088: main CI green on 140292ea1e",
+      "commitCount": 7395
     },
     "scores": {
       "priorityScore": 96,
@@ -283,35 +283,35 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 150032
+        "bytes": 151940
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139873
+        "bytes": 142019
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124829
+        "bytes": 125535
       },
       {
         "profile": "mobile",
         "path": "/project-shots/bbeats/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 44732
+        "bytes": 44870
       },
       {
         "profile": "og",
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 119143
+        "bytes": 121202
       }
     ],
     "source": "BorisThoris/BBeats@main"
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-08T19:03:59.277Z",
+    "generatedAt": "2026-12-08T22:20:45.924Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1912,
-      "testFiles": 755,
-      "sourceLines": 283873,
+      "sourceFiles": 1918,
+      "testFiles": 756,
+      "sourceLines": 284330,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1662
+          "files": 1668
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "d80aac5b4",
-      "lastCommitDate": "2026-12-08T20:43:09+02:00",
+      "head": "2dadfaea",
+      "lastCommitDate": "2026-12-08T23:48:28+02:00",
       "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3219
+      "commitCount": 3224
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 176787
+        "bytes": 103819
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 167251
+        "bytes": 101752
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 140326
+        "bytes": 88471
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 63153
+        "bytes": 58666
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 133577
+        "bytes": 86962
       }
     ],
     "trailers": [
