@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-09T00:34:26.439Z",
+    "generatedAt": "2026-12-09T20:24:24.250Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8579,
-      "testFiles": 3715,
-      "sourceLines": 1492278,
+      "sourceFiles": 8668,
+      "testFiles": 3760,
+      "sourceLines": 1503775,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7755
+          "files": 7830
         },
         {
           "directory": "e2e",
-          "files": 322
+          "files": 336
         },
         {
           "directory": "scripts",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "e51d3f2ec83",
-      "lastCommitDate": "2026-12-09T03:44:37+02:00",
-      "lastCommitSubject": "Close TASK-2081..2088: main CI green on 140292ea1e",
-      "commitCount": 7395
+      "head": "dab8fb6226c",
+      "lastCommitDate": "2026-12-09T22:20:18+02:00",
+      "lastCommitSubject": "markerNavigation test gives playback a silent engine, so no engine import outlives the environment",
+      "commitCount": 7476
     },
     "scores": {
       "priorityScore": 96,
@@ -283,35 +283,35 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 151940
+        "bytes": 149979
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142019
+        "bytes": 139885
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 125535
+        "bytes": 124914
       },
       {
         "profile": "mobile",
         "path": "/project-shots/bbeats/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 44870
+        "bytes": 44753
       },
       {
         "profile": "og",
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 121202
+        "bytes": 119140
       }
     ],
     "source": "BorisThoris/BBeats@main"
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-08T22:20:45.924Z",
+    "generatedAt": "2026-12-09T19:54:39.165Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1918,
-      "testFiles": 756,
-      "sourceLines": 284330,
+      "sourceFiles": 1944,
+      "testFiles": 758,
+      "sourceLines": 286183,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1668
+          "files": 1694
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "2dadfaea",
-      "lastCommitDate": "2026-12-08T23:48:28+02:00",
+      "head": "9c1c3df4b",
+      "lastCommitDate": "2026-12-09T21:36:17+02:00",
       "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3224
+      "commitCount": 3237
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103819
+        "bytes": 177603
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101752
+        "bytes": 166676
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88471
+        "bytes": 139923
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58666
+        "bytes": 63132
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86962
+        "bytes": 133669
       }
     ],
     "trailers": [
