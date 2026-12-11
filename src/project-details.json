@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-10T21:22:41.677Z",
+    "generatedAt": "2026-12-11T18:57:53.621Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8702,
-      "testFiles": 3776,
-      "sourceLines": 1508432,
+      "sourceFiles": 8704,
+      "testFiles": 3777,
+      "sourceLines": 1508981,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7860
+          "files": 7862
         },
         {
           "directory": "e2e",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "94e4c1bf7f9",
-      "lastCommitDate": "2026-12-10T23:10:07+02:00",
-      "lastCommitSubject": "Regenerate after the main-red fixes merge",
-      "commitCount": 7536
+      "head": "94ec86d3331",
+      "lastCommitDate": "2026-12-11T20:58:03+02:00",
+      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
+      "commitCount": 7559
     },
     "scores": {
       "priorityScore": 96,
@@ -283,35 +283,35 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149980
+        "bytes": 151947
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139884
+        "bytes": 142023
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124913
+        "bytes": 125538
       },
       {
         "profile": "mobile",
         "path": "/project-shots/bbeats/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 44753
+        "bytes": 44870
       },
       {
         "profile": "og",
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 119141
+        "bytes": 121204
       }
     ],
     "source": "BorisThoris/BBeats@main"
