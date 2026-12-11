@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-10T01:59:25.138Z",
+    "generatedAt": "2026-12-10T21:22:41.677Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8692,
-      "testFiles": 3771,
-      "sourceLines": 1507369,
+      "sourceFiles": 8702,
+      "testFiles": 3776,
+      "sourceLines": 1508432,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7851
+          "files": 7860
         },
         {
           "directory": "e2e",
-          "files": 339
+          "files": 340
         },
         {
           "directory": "scripts",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "cbff083f27b",
-      "lastCommitDate": "2026-12-10T03:20:03+02:00",
-      "lastCommitSubject": "Regenerate task views after the float-help merge",
-      "commitCount": 7505
+      "head": "94e4c1bf7f9",
+      "lastCommitDate": "2026-12-10T23:10:07+02:00",
+      "lastCommitSubject": "Regenerate after the main-red fixes merge",
+      "commitCount": 7536
     },
     "scores": {
       "priorityScore": 96,
@@ -283,14 +283,14 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149973
+        "bytes": 149980
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139885
+        "bytes": 139884
       },
       {
         "profile": "full",
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-09T21:40:54.574Z",
+    "generatedAt": "2026-12-11T02:19:19.683Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,21 +551,21 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1944,
-      "testFiles": 758,
-      "sourceLines": 286251,
+      "sourceFiles": 1970,
+      "testFiles": 766,
+      "sourceLines": 290629,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1694
+          "files": 1716
         },
         {
           "directory": "scripts",
-          "files": 128
+          "files": 129
         },
         {
           "directory": "e2e",
-          "files": 96
+          "files": 99
         },
         {
           "directory": "packages",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "7ebfc4cc2",
-      "lastCommitDate": "2026-12-09T23:16:38+02:00",
+      "head": "29022eb1",
+      "lastCommitDate": "2026-12-11T04:12:35+02:00",
       "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3242
+      "commitCount": 3289
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 176444
+        "bytes": 103779
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 167800
+        "bytes": 101691
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139583
+        "bytes": 88418
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 63160
+        "bytes": 58662
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 133637
+        "bytes": 86936
       }
     ],
     "trailers": [
