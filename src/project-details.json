@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "94ec86d3331",
-      "lastCommitDate": "2026-12-11T20:58:03+02:00",
-      "lastCommitSubject": "Refresh screenshots, card, icons and metadata [meta-bot]",
-      "commitCount": 7559
+      "head": "2b95fae98d",
+      "lastCommitDate": "2026-12-12T04:26:45+02:00",
+      "lastCommitSubject": "TASK-2139: three critical specs passed only on retry in Nightly 48853688547, filed with their errors",
+      "commitCount": 7563
     },
     "scores": {
       "priorityScore": 96,
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-11T02:19:19.683Z",
+    "generatedAt": "2026-12-12T03:06:41.550Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,21 +551,21 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1970,
-      "testFiles": 766,
-      "sourceLines": 290629,
+      "sourceFiles": 1977,
+      "testFiles": 768,
+      "sourceLines": 291487,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1716
+          "files": 1721
         },
         {
           "directory": "scripts",
-          "files": 129
+          "files": 130
         },
         {
           "directory": "e2e",
-          "files": 99
+          "files": 100
         },
         {
           "directory": "packages",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "29022eb1",
-      "lastCommitDate": "2026-12-11T04:12:35+02:00",
-      "lastCommitSubject": "Refresh the repo model",
-      "commitCount": 3289
+      "head": "635f25d4",
+      "lastCommitDate": "2026-12-12T05:00:23+02:00",
+      "lastCommitSubject": "Regenerate after merging the starting kits",
+      "commitCount": 3295
     },
     "scores": {
       "priorityScore": 94,
@@ -609,7 +609,7 @@
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101691
+        "bytes": 101673
       },
       {
         "profile": "full",
@@ -623,14 +623,14 @@
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58662
+        "bytes": 58666
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86936
+        "bytes": 86923
       }
     ],
     "trailers": [
