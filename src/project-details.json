@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-11T18:57:53.621Z",
+    "generatedAt": "2026-12-13T02:17:16.063Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8704,
-      "testFiles": 3777,
-      "sourceLines": 1508981,
+      "sourceFiles": 8711,
+      "testFiles": 3781,
+      "sourceLines": 1510575,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7862
+          "files": 7869
         },
         {
           "directory": "e2e",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "2b95fae98d",
-      "lastCommitDate": "2026-12-12T04:26:45+02:00",
-      "lastCommitSubject": "TASK-2139: three critical specs passed only on retry in Nightly 48853688547, filed with their errors",
-      "commitCount": 7563
+      "head": "551f768d9d5",
+      "lastCommitDate": "2026-12-13T03:54:40+02:00",
+      "lastCommitSubject": "TASK-2110: keep the save-state runtime's two interfaces file-local (knip unused-types budget 50)",
+      "commitCount": 7613
     },
     "scores": {
       "priorityScore": 96,
@@ -283,35 +283,35 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 151947
+        "bytes": 149974
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 142023
+        "bytes": 139895
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 125538
+        "bytes": 124914
       },
       {
         "profile": "mobile",
         "path": "/project-shots/bbeats/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 44870
+        "bytes": 44753
       },
       {
         "profile": "og",
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 121204
+        "bytes": 119141
       }
     ],
     "source": "BorisThoris/BBeats@main"
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-12T03:06:41.550Z",
+    "generatedAt": "2026-12-13T00:26:03.315Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1977,
-      "testFiles": 768,
-      "sourceLines": 291487,
+      "sourceFiles": 1981,
+      "testFiles": 771,
+      "sourceLines": 292500,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1721
+          "files": 1722
         },
         {
           "directory": "scripts",
@@ -565,7 +565,7 @@
         },
         {
           "directory": "e2e",
-          "files": 100
+          "files": 102
         },
         {
           "directory": "packages",
@@ -573,7 +573,7 @@
         },
         {
           "directory": ".",
-          "files": 7
+          "files": 8
         }
       ],
       "hasTests": true,
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "635f25d4",
-      "lastCommitDate": "2026-12-12T05:00:23+02:00",
-      "lastCommitSubject": "Regenerate after merging the starting kits",
-      "commitCount": 3295
+      "head": "447f6159",
+      "lastCommitDate": "2026-12-13T02:18:42+02:00",
+      "lastCommitSubject": "Regenerate after merging rules 125",
+      "commitCount": 3307
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103779
+        "bytes": 103854
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101673
+        "bytes": 101656
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88418
+        "bytes": 88379
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58666
+        "bytes": 58722
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86923
+        "bytes": 86926
       }
     ],
     "trailers": [
