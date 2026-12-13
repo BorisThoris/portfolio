@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-13T02:17:16.063Z",
+    "generatedAt": "2026-12-13T15:37:17.364Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8711,
-      "testFiles": 3781,
-      "sourceLines": 1510575,
+      "sourceFiles": 8775,
+      "testFiles": 3810,
+      "sourceLines": 1518633,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7869
+          "files": 7926
         },
         {
           "directory": "e2e",
-          "files": 340
+          "files": 347
         },
         {
           "directory": "scripts",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "551f768d9d5",
-      "lastCommitDate": "2026-12-13T03:54:40+02:00",
-      "lastCommitSubject": "TASK-2110: keep the save-state runtime's two interfaces file-local (knip unused-types budget 50)",
-      "commitCount": 7613
+      "head": "bbd283e290",
+      "lastCommitDate": "2026-12-13T18:18:47+02:00",
+      "lastCommitSubject": "Hybrid UI plan: Studio's gap per competitor, the rebuild-or-keep test, and one donor design per surface",
+      "commitCount": 7650
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149974
+        "bytes": 149979
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139895
+        "bytes": 139885
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124914
+        "bytes": 124911
       },
       {
         "profile": "mobile",
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-13T00:26:03.315Z",
+    "generatedAt": "2026-12-13T13:53:46.048Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1981,
-      "testFiles": 771,
-      "sourceLines": 292500,
+      "sourceFiles": 1990,
+      "testFiles": 775,
+      "sourceLines": 294057,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1722
+          "files": 1731
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "447f6159",
-      "lastCommitDate": "2026-12-13T02:18:42+02:00",
-      "lastCommitSubject": "Regenerate after merging rules 125",
-      "commitCount": 3307
+      "head": "4f247a4f",
+      "lastCommitDate": "2026-12-13T15:39:47+02:00",
+      "lastCommitSubject": "Competitor gaps: refresh stale rows from the 2026-12-13 sweep",
+      "commitCount": 3321
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103854
+        "bytes": 103855
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101656
+        "bytes": 101662
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88379
+        "bytes": 88421
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58722
+        "bytes": 58730
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86926
+        "bytes": 86985
       }
     ],
     "trailers": [
