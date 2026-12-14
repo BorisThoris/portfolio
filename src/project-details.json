@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-13T15:37:17.364Z",
+    "generatedAt": "2026-12-13T23:25:01.400Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8775,
-      "testFiles": 3810,
-      "sourceLines": 1518633,
+      "sourceFiles": 8909,
+      "testFiles": 3861,
+      "sourceLines": 1533848,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 7926
+          "files": 8052
         },
         {
           "directory": "e2e",
-          "files": 347
+          "files": 355
         },
         {
           "directory": "scripts",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "bbd283e290",
-      "lastCommitDate": "2026-12-13T18:18:47+02:00",
-      "lastCommitSubject": "Hybrid UI plan: Studio's gap per competitor, the rebuild-or-keep test, and one donor design per surface",
-      "commitCount": 7650
+      "head": "cea700d6986",
+      "lastCommitDate": "2026-12-14T01:14:57+02:00",
+      "lastCommitSubject": "Return and master chain test registers its fake nodes as AudioNode, now that the runtime is typed",
+      "commitCount": 7700
     },
     "scores": {
       "priorityScore": 96,
@@ -290,7 +290,7 @@
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139885
+        "bytes": 139881
       },
       {
         "profile": "full",
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-13T13:53:46.048Z",
+    "generatedAt": "2026-12-13T19:27:41.542Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -551,13 +551,13 @@
       "devDependencyCount": 49
     },
     "metrics": {
-      "sourceFiles": 1990,
-      "testFiles": 775,
-      "sourceLines": 294057,
+      "sourceFiles": 1994,
+      "testFiles": 776,
+      "sourceLines": 294358,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 1731
+          "files": 1735
         },
         {
           "directory": "scripts",
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "4f247a4f",
-      "lastCommitDate": "2026-12-13T15:39:47+02:00",
-      "lastCommitSubject": "Competitor gaps: refresh stale rows from the 2026-12-13 sweep",
-      "commitCount": 3321
+      "head": "b3f08f4f",
+      "lastCommitDate": "2026-12-13T21:19:55+02:00",
+      "lastCommitSubject": "Regenerate after the weak-memory on-ramp",
+      "commitCount": 3333
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103855
+        "bytes": 103786
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101662
+        "bytes": 101635
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88421
+        "bytes": 88418
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58730
+        "bytes": 58684
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86985
+        "bytes": 86900
       }
     ],
     "trailers": [
