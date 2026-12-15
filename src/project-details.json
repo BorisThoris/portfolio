@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-13T23:25:01.400Z",
+    "generatedAt": "2026-12-14T23:23:02.482Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,17 +232,17 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8909,
-      "testFiles": 3861,
-      "sourceLines": 1533848,
+      "sourceFiles": 8996,
+      "testFiles": 3901,
+      "sourceLines": 1546455,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 8052
+          "files": 8128
         },
         {
           "directory": "e2e",
-          "files": 355
+          "files": 366
         },
         {
           "directory": "scripts",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "cea700d6986",
-      "lastCommitDate": "2026-12-14T01:14:57+02:00",
-      "lastCommitSubject": "Return and master chain test registers its fake nodes as AudioNode, now that the runtime is typed",
-      "commitCount": 7700
+      "head": "f8eb2e96a68",
+      "lastCommitDate": "2026-12-15T01:10:44+02:00",
+      "lastCommitSubject": "The wave-2 mix tools and analysis effects are TypeScript, so core JS does not grow (151)",
+      "commitCount": 7766
     },
     "scores": {
       "priorityScore": 96,
@@ -283,7 +283,7 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149979
+        "bytes": 149980
       },
       {
         "profile": "desktop",
@@ -297,7 +297,7 @@
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124911
+        "bytes": 124914
       },
       {
         "profile": "mobile",
@@ -479,7 +479,7 @@
   },
   "memory-dungeon": {
     "slug": "memory-dungeon",
-    "generatedAt": "2026-12-13T19:27:41.542Z",
+    "generatedAt": "2026-12-14T13:31:32.964Z",
     "version": "1.0.0",
     "classification": "web-app",
     "links": {
@@ -582,10 +582,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "b3f08f4f",
-      "lastCommitDate": "2026-12-13T21:19:55+02:00",
-      "lastCommitSubject": "Regenerate after the weak-memory on-ramp",
-      "commitCount": 3333
+      "head": "0cb844300b",
+      "lastCommitDate": "2026-12-14T01:53:15+02:00",
+      "lastCommitSubject": "Store page notes: fix the Unverified bullet's subject and the proposed short description's wording",
+      "commitCount": 3336
     },
     "scores": {
       "priorityScore": 94,
@@ -602,35 +602,35 @@
         "path": "/project-shots/memory-dungeon/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 103786
+        "bytes": 177482
       },
       {
         "profile": "desktop",
         "path": "/project-shots/memory-dungeon/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 101635
+        "bytes": 167917
       },
       {
         "profile": "full",
         "path": "/project-shots/memory-dungeon/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 88418
+        "bytes": 139986
       },
       {
         "profile": "mobile",
         "path": "/project-shots/memory-dungeon/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 58684
+        "bytes": 63127
       },
       {
         "profile": "og",
         "path": "/project-shots/memory-dungeon/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 86900
+        "bytes": 133706
       }
     ],
     "trailers": [
