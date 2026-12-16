@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-14T23:23:02.482Z",
+    "generatedAt": "2026-12-15T23:34:57.520Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,21 +232,21 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 8996,
-      "testFiles": 3901,
-      "sourceLines": 1546455,
+      "sourceFiles": 9078,
+      "testFiles": 3943,
+      "sourceLines": 1554546,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 8128
+          "files": 8197
         },
         {
           "directory": "e2e",
-          "files": 366
+          "files": 377
         },
         {
           "directory": "scripts",
-          "files": 224
+          "files": 226
         },
         {
           "directory": "public",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "f8eb2e96a68",
-      "lastCommitDate": "2026-12-15T01:10:44+02:00",
-      "lastCommitSubject": "The wave-2 mix tools and analysis effects are TypeScript, so core JS does not grow (151)",
-      "commitCount": 7766
+      "head": "c4ab1e6269f",
+      "lastCommitDate": "2026-12-16T01:16:01+02:00",
+      "lastCommitSubject": "Close the wave-3 tasks: CI green on 5144d9b60; TASK-2090 superseded by TASK-2290",
+      "commitCount": 7863
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149980
+        "bytes": 149982
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139881
+        "bytes": 139882
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124914
+        "bytes": 124911
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 119141
+        "bytes": 119136
       }
     ],
     "source": "BorisThoris/BBeats@main"
