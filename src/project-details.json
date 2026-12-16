@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-15T23:34:57.520Z",
+    "generatedAt": "2026-12-16T20:24:59.086Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 9078,
-      "testFiles": 3943,
-      "sourceLines": 1554546,
+      "sourceFiles": 9161,
+      "testFiles": 3988,
+      "sourceLines": 1564325,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 8197
+          "files": 8278
         },
         {
           "directory": "e2e",
@@ -246,7 +246,7 @@
         },
         {
           "directory": "scripts",
-          "files": 226
+          "files": 228
         },
         {
           "directory": "public",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "c4ab1e6269f",
-      "lastCommitDate": "2026-12-16T01:16:01+02:00",
-      "lastCommitSubject": "Close the wave-3 tasks: CI green on 5144d9b60; TASK-2090 superseded by TASK-2290",
-      "commitCount": 7863
+      "head": "fa40936eb1a",
+      "lastCommitDate": "2026-12-16T21:56:11+02:00",
+      "lastCommitSubject": "Board: TASK-1070 is done",
+      "commitCount": 7955
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149982
+        "bytes": 149974
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139882
+        "bytes": 139885
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124911
+        "bytes": 124908
       },
       {
         "profile": "mobile",
@@ -311,14 +311,14 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 119136
+        "bytes": 119140
       }
     ],
     "source": "BorisThoris/BBeats@main"
   },
   "vyb-chess": {
     "slug": "vyb-chess",
-    "generatedAt": "2026-11-27T00:55:07.926Z",
+    "generatedAt": "2026-12-16T14:34:07.394Z",
     "version": "0.2.0",
     "classification": "web-app",
     "links": {
@@ -400,10 +400,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "9bb40f2",
-      "lastCommitDate": "2026-11-28T19:45:49+02:00",
-      "lastCommitSubject": "Steam draft: store media from the current build (screenshots, lab and replay clips, section headers)",
-      "commitCount": 507
+      "head": "eb1b48e",
+      "lastCommitDate": "2026-12-16T16:13:32+02:00",
+      "lastCommitSubject": "CI: test workflows run only on demand",
+      "commitCount": 510
     },
     "scores": {
       "priorityScore": 98,
@@ -420,35 +420,35 @@
         "path": "/project-shots/vyb-chess/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 99675
+        "bytes": 99852
       },
       {
         "profile": "desktop",
         "path": "/project-shots/vyb-chess/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 95329
+        "bytes": 95439
       },
       {
         "profile": "full",
         "path": "/project-shots/vyb-chess/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 79749
+        "bytes": 79771
       },
       {
         "profile": "mobile",
         "path": "/project-shots/vyb-chess/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 50188
+        "bytes": 50223
       },
       {
         "profile": "og",
         "path": "/project-shots/vyb-chess/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 80573
+        "bytes": 80187
       }
     ],
     "trailers": [
