@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-16T20:24:59.086Z",
+    "generatedAt": "2026-12-19T01:41:41.898Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,21 +232,21 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 9161,
-      "testFiles": 3988,
-      "sourceLines": 1564325,
+      "sourceFiles": 9468,
+      "testFiles": 4110,
+      "sourceLines": 1602588,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 8278
+          "files": 8573
         },
         {
           "directory": "e2e",
-          "files": 377
+          "files": 388
         },
         {
           "directory": "scripts",
-          "files": 228
+          "files": 229
         },
         {
           "directory": "public",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "fa40936eb1a",
-      "lastCommitDate": "2026-12-16T21:56:11+02:00",
-      "lastCommitSubject": "Board: TASK-1070 is done",
-      "commitCount": 7955
+      "head": "383f3049f0b",
+      "lastCommitDate": "2026-12-19T02:56:43+02:00",
+      "lastCommitSubject": "Merge remote-tracking branch 'origin/main' into quantize-clips",
+      "commitCount": 8149
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149974
+        "bytes": 149978
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139885
+        "bytes": 139881
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124908
+        "bytes": 124907
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 119140
+        "bytes": 119131
       }
     ],
     "source": "BorisThoris/BBeats@main"
