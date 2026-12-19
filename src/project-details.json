@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-19T01:41:41.898Z",
+    "generatedAt": "2026-12-19T02:47:55.398Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 9468,
-      "testFiles": 4110,
-      "sourceLines": 1602588,
+      "sourceFiles": 9470,
+      "testFiles": 4111,
+      "sourceLines": 1602734,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 8573
+          "files": 8575
         },
         {
           "directory": "e2e",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "383f3049f0b",
-      "lastCommitDate": "2026-12-19T02:56:43+02:00",
-      "lastCommitSubject": "Merge remote-tracking branch 'origin/main' into quantize-clips",
-      "commitCount": 8149
+      "head": "6dbd57557e6",
+      "lastCommitDate": "2026-12-19T04:02:54+02:00",
+      "lastCommitSubject": "Merge remote-tracking branch 'origin/main' into stop-returns",
+      "commitCount": 8152
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149978
+        "bytes": 149992
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139881
+        "bytes": 139892
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124907
+        "bytes": 124910
       },
       {
         "profile": "mobile",
@@ -311,7 +311,7 @@
         "path": "/project-shots/bbeats/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 119131
+        "bytes": 119141
       }
     ],
     "source": "BorisThoris/BBeats@main"
