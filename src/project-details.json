@@ -156,7 +156,7 @@
   },
   "bbeats": {
     "slug": "bbeats",
-    "generatedAt": "2026-12-19T02:47:55.398Z",
+    "generatedAt": "2026-12-19T20:25:56.614Z",
     "version": "0.1.0",
     "classification": "web-app",
     "links": {
@@ -232,13 +232,13 @@
       "devDependencyCount": 61
     },
     "metrics": {
-      "sourceFiles": 9470,
-      "testFiles": 4111,
-      "sourceLines": 1602734,
+      "sourceFiles": 9473,
+      "testFiles": 4112,
+      "sourceLines": 1602883,
       "largestDirectories": [
         {
           "directory": "src",
-          "files": 8575
+          "files": 8577
         },
         {
           "directory": "e2e",
@@ -263,10 +263,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "6dbd57557e6",
-      "lastCommitDate": "2026-12-19T04:02:54+02:00",
-      "lastCommitSubject": "Merge remote-tracking branch 'origin/main' into stop-returns",
-      "commitCount": 8152
+      "head": "b76d0d50083",
+      "lastCommitDate": "2026-12-19T18:19:12+02:00",
+      "lastCommitSubject": "Export format tests load the lazy export modules before any test's clock starts",
+      "commitCount": 8165
     },
     "scores": {
       "priorityScore": 96,
@@ -283,21 +283,21 @@
         "path": "/project-shots/bbeats/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 149992
+        "bytes": 149982
       },
       {
         "profile": "desktop",
         "path": "/project-shots/bbeats/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 139892
+        "bytes": 139885
       },
       {
         "profile": "full",
         "path": "/project-shots/bbeats/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 124910
+        "bytes": 124913
       },
       {
         "profile": "mobile",
