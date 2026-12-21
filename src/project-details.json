@@ -318,7 +318,7 @@
   },
   "vyb-chess": {
     "slug": "vyb-chess",
-    "generatedAt": "2026-12-20T21:15:20.236Z",
+    "generatedAt": "2026-12-21T12:59:04.411Z",
     "version": "0.2.0",
     "classification": "web-app",
     "links": {
@@ -371,7 +371,7 @@
     "metrics": {
       "sourceFiles": 352,
       "testFiles": 141,
-      "sourceLines": 91450,
+      "sourceLines": 91559,
       "largestDirectories": [
         {
           "directory": "app",
@@ -400,10 +400,10 @@
     },
     "git": {
       "branch": "main",
-      "head": "3bac9c2",
-      "lastCommitDate": "2026-12-20T23:10:43+02:00",
-      "lastCommitSubject": "Merge pull request #12 from BorisThoris/english-ui",
-      "commitCount": 513
+      "head": "31f0d79",
+      "lastCommitDate": "2026-12-21T14:53:18+02:00",
+      "lastCommitSubject": "Merge pull request #13 from BorisThoris/fix/language-review",
+      "commitCount": 516
     },
     "scores": {
       "priorityScore": 98,
@@ -420,35 +420,35 @@
         "path": "/project-shots/vyb-chess/latest/card.jpg",
         "width": 1600,
         "height": 900,
-        "bytes": 88349
+        "bytes": 88270
       },
       {
         "profile": "desktop",
         "path": "/project-shots/vyb-chess/latest/desktop.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 85606
+        "bytes": 85513
       },
       {
         "profile": "full",
         "path": "/project-shots/vyb-chess/latest/full.jpg",
         "width": 1440,
         "height": 900,
-        "bytes": 71160
+        "bytes": 71180
       },
       {
         "profile": "mobile",
         "path": "/project-shots/vyb-chess/latest/mobile.jpg",
         "width": 430,
         "height": 932,
-        "bytes": 43351
+        "bytes": 43375
       },
       {
         "profile": "og",
         "path": "/project-shots/vyb-chess/latest/og.jpg",
         "width": 1200,
         "height": 630,
-        "bytes": 69455
+        "bytes": 69235
       }
     ],
     "trailers": [
