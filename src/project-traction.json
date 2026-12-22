@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "note": "Nexus Mods and YouTube figures are recounted automatically once a day from their public APIs; itch.io and Reddit figures when their APIs answer. Each figure keeps the date it was last confirmed. YouTube counts above a thousand are rounded.",
   "summary": {
     "title": "Mods people actually downloaded.",
     "lede": "Since October I have been releasing PC game mods: real crash damage and first-person cameras for games from the 2000s. These are the counts so far, from the platforms themselves.",
     "stats": [
       {
-        "value": "1,609",
+        "value": "1,640",
         "label": "downloads on Nexus Mods across 14 mods",
         "source": {
           "type": "nexus",
@@ -16,15 +16,15 @@
         "template": "downloads on Nexus Mods across {count} mods",
         "counts": {
           "value": {
-            "value": 1609,
+            "value": 1640,
             "count": 14,
-            "checked": "2026-12-21"
+            "checked": "2026-12-22"
           }
         },
-        "checked": "2026-12-21"
+        "checked": "2026-12-22"
       },
       {
-        "value": "11.9K",
+        "value": "12K",
         "label": "views on the mod trailers on YouTube",
         "source": {
           "type": "youtube",
@@ -50,23 +50,23 @@
         },
         "counts": {
           "value": {
-            "value": 11895,
+            "value": 11978,
             "known": {
-              "4-6-hNEtwwQ": 656,
-              "ep-ievKrJcE": 613,
+              "4-6-hNEtwwQ": 665,
+              "ep-ievKrJcE": 617,
               "0dDv0iSMMjE": 1536,
-              "ijG2ohXj3T4": 2308,
-              "GmHsk_AN90w": 2812,
-              "KrBGs7qC9HQ": 942,
+              "ijG2ohXj3T4": 2309,
+              "GmHsk_AN90w": 2847,
+              "KrBGs7qC9HQ": 950,
               "Ml9S1rs-Ojw": 318,
-              "s71bntM9TgA": 129,
-              "zmS1hgDq2V4": 167,
-              "SWch0aE6Kg8": 193,
-              "OjZO3vWzLWs": 956,
-              "kv9D2xI_BMg": 871,
+              "s71bntM9TgA": 130,
+              "zmS1hgDq2V4": 168,
+              "SWch0aE6Kg8": 198,
+              "OjZO3vWzLWs": 967,
+              "kv9D2xI_BMg": 874,
               "MUwfYjgVhqU": 137,
-              "fyOQR8czrdc": 187,
-              "u4Tvq6f6YtE": 70,
+              "fyOQR8czrdc": 191,
+              "u4Tvq6f6YtE": 71,
               "uZNwVSXWy3Y": 30,
               "Tzt0gsdY55o": 83,
               "-v-D8zpNiTE": 501,
@@ -108,26 +108,27 @@
               "OUzzQwFVkvI": 6,
               "n_jfzyriYTI": 8,
               "xDefKTwgxO4": 6,
-              "x4lRYOIk7QM": 9,
+              "x4lRYOIk7QM": 14,
               "VYksMYFUCRI": 11,
-              "Qt9CvLo1iyI": 19,
+              "Qt9CvLo1iyI": 23,
               "DASfDqNy0qc": 55,
-              "17U5dcLC8Oo": 25,
-              "8I_rUJiMQaE": 33,
+              "17U5dcLC8Oo": 28,
+              "8I_rUJiMQaE": 36,
               "qqnzlIp-vS0": 14,
-              "UIhmCIkbS94": 1474,
-              "e4r9QM1hdiw": 2953,
-              "1MK3W4KHft4": 79,
-              "ARQWbyvF7BE": 961,
-              "RcsDITiAqSs": 340,
-              "lQAKCd5jbrE": 5745,
-              "p4nn22OBvm4": 1478,
-              "QJP--inr4iw": 4733
+              "UIhmCIkbS94": 1481,
+              "e4r9QM1hdiw": 2960,
+              "1MK3W4KHft4": 80,
+              "ARQWbyvF7BE": 964,
+              "RcsDITiAqSs": 350,
+              "lQAKCd5jbrE": 5869,
+              "p4nn22OBvm4": 1586,
+              "QJP--inr4iw": 5420,
+              "AqAMCua7vto": 837
             },
-            "checked": "2026-12-21"
+            "checked": "2026-12-22"
           }
         },
-        "checked": "2026-12-21"
+        "checked": "2026-12-22"
       },
       {
         "value": "250",
@@ -229,7 +230,7 @@
           "checked": "2026-11-11"
         },
         {
-          "value": "7.9K",
+          "value": "8K",
           "label": "views across five NFS trailers on YouTube (Carbon 1.0 trailer: 2.3K)",
           "url": "https://www.youtube.com/watch?v=ijG2ohXj3T4",
           "source": {
@@ -257,13 +258,13 @@
           },
           "counts": {
             "value": {
-              "value": 7925,
+              "value": 7974,
               "known": {
-                "4-6-hNEtwwQ": 656,
-                "ep-ievKrJcE": 613,
+                "4-6-hNEtwwQ": 665,
+                "ep-ievKrJcE": 617,
                 "0dDv0iSMMjE": 1536,
-                "ijG2ohXj3T4": 2308,
-                "GmHsk_AN90w": 2812,
+                "ijG2ohXj3T4": 2309,
+                "GmHsk_AN90w": 2847,
                 "uZNwVSXWy3Y": 30,
                 "Tzt0gsdY55o": 83,
                 "-v-D8zpNiTE": 501,
@@ -306,28 +307,29 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             },
             "carbon": {
-              "value": 2308,
+              "value": 2309,
               "known": {
-                "ijG2ohXj3T4": 2308,
+                "ijG2ohXj3T4": 2309,
                 "BTOwCtZELyA": 2,
                 "UqCAzIzCzdU": 3,
                 "MPd2KdlWYj4": 7,
@@ -358,30 +360,31 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
-          "value": "596",
-          "label": "Nexus downloads across the five games (Most Wanted: 372)",
+          "value": "607",
+          "label": "Nexus downloads across the five games (Most Wanted: 378)",
           "url": "https://www.nexusmods.com/needforspeedmostwanted2005/mods/349",
           "source": {
             "type": "nexus",
@@ -426,17 +429,17 @@
           },
           "counts": {
             "value": {
-              "value": 596,
+              "value": 607,
               "count": 5,
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             },
             "mw": {
-              "value": 372,
+              "value": 378,
               "count": 1,
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
           "value": "1,193",
@@ -549,7 +552,7 @@
         },
         {
           "value": "2.2K",
-          "label": "views across the first-person trailers on YouTube (Hit & Run: 871)",
+          "label": "views across the first-person trailers on YouTube (Hit & Run: 874)",
           "url": "https://www.youtube.com/watch?v=kv9D2xI_BMg",
           "source": {
             "type": "youtube",
@@ -576,13 +579,13 @@
           },
           "counts": {
             "value": {
-              "value": 2221,
+              "value": 2240,
               "known": {
-                "OjZO3vWzLWs": 956,
-                "kv9D2xI_BMg": 871,
+                "OjZO3vWzLWs": 967,
+                "kv9D2xI_BMg": 874,
                 "MUwfYjgVhqU": 137,
-                "fyOQR8czrdc": 187,
-                "u4Tvq6f6YtE": 70,
+                "fyOQR8czrdc": 191,
+                "u4Tvq6f6YtE": 71,
                 "BTOwCtZELyA": 2,
                 "UqCAzIzCzdU": 3,
                 "MPd2KdlWYj4": 7,
@@ -613,28 +616,29 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             },
             "shar": {
-              "value": 871,
+              "value": 874,
               "known": {
-                "kv9D2xI_BMg": 871,
+                "kv9D2xI_BMg": 874,
                 "BTOwCtZELyA": 2,
                 "UqCAzIzCzdU": 3,
                 "MPd2KdlWYj4": 7,
@@ -665,30 +669,31 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
-          "value": "361",
-          "label": "Nexus downloads across the five mods (Hit & Run First Person: 148)",
+          "value": "372",
+          "label": "Nexus downloads across the five mods (Hit & Run First Person: 154)",
           "url": "https://www.nexusmods.com/thesimpsonshitandrun/mods/67",
           "source": {
             "type": "nexus",
@@ -733,17 +738,17 @@
           },
           "counts": {
             "value": {
-              "value": 361,
+              "value": 372,
               "count": 5,
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             },
             "shar": {
-              "value": 148,
+              "value": 154,
               "count": 1,
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ],
       "links": [
@@ -780,10 +785,10 @@
       "headlineUnit": "upvotes on r/driver"
     },
     "gta-sa-mod": {
-      "headline": "416 Nexus downloads",
+      "headline": "421 Nexus downloads",
       "stats": [
         {
-          "value": "416",
+          "value": "421",
           "label": "Nexus downloads of Personal Fleet",
           "url": "https://www.nexusmods.com/gtasanandreas/mods/3106",
           "source": {
@@ -799,12 +804,12 @@
           },
           "counts": {
             "value": {
-              "value": 416,
+              "value": 421,
               "count": 1,
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
           "value": "38",
@@ -870,10 +875,10 @@
             "value": {
               "value": 38,
               "count": 1,
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ],
       "links": [
@@ -955,26 +960,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ],
       "links": [
@@ -1056,26 +1062,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ],
       "links": [
@@ -1134,26 +1141,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
           "value": "51",
@@ -1238,26 +1246,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
           "value": "46",
@@ -1341,26 +1350,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
           "value": "91",
@@ -1439,26 +1449,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1527,26 +1538,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         }
       ]
     },
@@ -1613,26 +1625,27 @@
                 "OUzzQwFVkvI": 6,
                 "n_jfzyriYTI": 8,
                 "xDefKTwgxO4": 6,
-                "x4lRYOIk7QM": 9,
+                "x4lRYOIk7QM": 14,
                 "VYksMYFUCRI": 11,
-                "Qt9CvLo1iyI": 19,
+                "Qt9CvLo1iyI": 23,
                 "DASfDqNy0qc": 55,
-                "17U5dcLC8Oo": 25,
-                "8I_rUJiMQaE": 33,
+                "17U5dcLC8Oo": 28,
+                "8I_rUJiMQaE": 36,
                 "qqnzlIp-vS0": 14,
-                "UIhmCIkbS94": 1474,
-                "e4r9QM1hdiw": 2953,
-                "1MK3W4KHft4": 79,
-                "ARQWbyvF7BE": 961,
-                "RcsDITiAqSs": 340,
-                "lQAKCd5jbrE": 5745,
-                "p4nn22OBvm4": 1478,
-                "QJP--inr4iw": 4733
+                "UIhmCIkbS94": 1481,
+                "e4r9QM1hdiw": 2960,
+                "1MK3W4KHft4": 80,
+                "ARQWbyvF7BE": 964,
+                "RcsDITiAqSs": 350,
+                "lQAKCd5jbrE": 5869,
+                "p4nn22OBvm4": 1586,
+                "QJP--inr4iw": 5420,
+                "AqAMCua7vto": 837
               },
-              "checked": "2026-12-21"
+              "checked": "2026-12-22"
             }
           },
-          "checked": "2026-12-21"
+          "checked": "2026-12-22"
         },
         {
           "value": "50",
