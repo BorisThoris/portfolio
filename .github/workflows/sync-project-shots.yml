@@ -12,7 +12,7 @@ on:
 
 concurrency:
   group: sync-project-shots
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -20,22 +20,10 @@ permissions:
 jobs:
   sync:
     name: Pull each project's screenshots and metadata
-    # Self-hosted (owner's decision, 2026-10-13): GitHub-hosted jobs are refused while the
-    # account's Actions billing is suspended, so Linux jobs run on the owner's own ARM64 boxes
-    # (the Kinhank and the tablet, Debian in proot, one runner per repo on each).
-    # Either box, deliberately. Pinning this to the rt7 label (2026-10-25) stopped
-    # the Kinhank taking jobs it cannot finish, but it also made rt7 a single point
-    # of failure - and that box is not dependable either: Android reaped its fleet
-    # supervisor at 01:13Z and nothing noticed until 13:29Z, so an hourly sync sat
-    # queued with no eligible runner for seven hours and the site went stale. A job
-    # the Kinhank picks up fails and loses nothing (the push below retries onto
-    # whatever landed first, and the next hourly pass re-syncs); a job no runner may
-    # pick up is unbounded. Availability wins for a scheduled job, which is also how
-    # the rest of this setup is built.
-    # The Kinhank fails because its proot session takes signal 11 about 24 seconds
-    # into a job (it runs proot 5.1.107.99; rt7 runs .100). Re-run such a job and it
-    # will land on whichever runner is free. Remove this comment once that is fixed.
-    runs-on: [self-hosted, Linux]
+    # GitHub's own machines (free for a public repo; they take jobs again since December 2026).
+    # The home runners this used before went offline whenever the tablet killed them, and the
+    # hourly run then sat queued until the next one cancelled it (22 to 30 December 2026).
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -55,26 +43,11 @@ jobs:
           PROJECT_META_MIRROR: .meta-mirror
         run: node scripts/meta/sync-project-meta.mjs --write
 
-      # Download and view counts for the released mods and videos. Runs every hour
-      # but recounts only once a day, so the numbers add at most one change a day to
-      # the bot's commit. A source that fails keeps its last confirmed figure and
-      # date; a failure here must never stop the screenshot sync.
-      - name: Recount traction figures (once a day)
-        env:
-          ITCH_API_KEY: ${{ secrets.ITCH_API_KEY }}
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: node scripts/refresh-traction.mjs --write || echo "traction refresh failed; keeping the last figures"
-
-      # The index's status lights: does each public demo still answer? Also once a
-      # day; a demo is shown as down only after two failed days in a row.
-      - name: Check the live demo links (once a day)
-        run: node scripts/check-deployments.mjs --write || echo "link check failed; keeping the last results"
-
       - name: Commit what changed
         run: |
           git config user.name "project-meta bot"
           git config user.email "project-meta-bot@users.noreply.github.com"
-          git add public/project-shots src/project-data.json src/project-details.json src/repo-analysis.json src/project-traction.json src/project-health.json
+          git add public/project-shots src/project-data.json src/project-details.json src/repo-analysis.json
           if git diff --cached --quiet; then
             echo "nothing changed"
             exit 0

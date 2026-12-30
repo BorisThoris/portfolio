@@ -1,6 +1,6 @@
 name: Verify portfolio
 on:
-  # Manual only (owner's call, 2026-12-16): the self-hosted runners are a home PC.
+  # Manual only (owner's call, 2026-12-16).
   # Run it from Actions -> this workflow -> Run workflow.
   workflow_dispatch:
 permissions:
@@ -11,27 +11,7 @@ concurrency:
 
 jobs:
   verify:
-    # Self-hosted (owner's decision, 2026-10-13): GitHub-hosted jobs are refused while the
-    # account's Actions billing is suspended, so Linux jobs run on the owner's own ARM64 boxes
-    # (the Kinhank and the tablet, Debian in proot, one runner per repo on each).
-    # Either box, deliberately. Pinning this to the rt7 label (2026-10-25) stopped
-    # the Kinhank taking jobs it cannot finish, but it also made rt7 a single point
-    # of failure - and that box is not dependable either: Android reaped its fleet
-    # supervisor at 01:13Z and nothing noticed until 13:29Z, so an hourly sync sat
-    # queued with no eligible runner for seven hours and the site went stale. A job
-    # the Kinhank picks up fails and costs a re-run; a job no runner may pick up is
-    # unbounded, and on the sync workflow that means the site stops updating. Both
-    # workflows keep the same rule, which is also how the rest of this setup is built.
-    # The Kinhank fails because its proot session takes signal 11 about 24 seconds
-    # into a job (it runs proot 5.1.107.99; rt7 runs .100). Re-run such a job and it
-    # will land on whichever runner is free. Remove this comment once that is fixed.
-    runs-on: [self-hosted, Linux]
-    # 15 was too tight for this hardware and silently became the failure mode:
-    # GitHub reports a job it cancels for timeout as "cancelled", not "failed",
-    # so the runs just stopped going green with no error to read. Measured on
-    # the self-hosted nodes: 4, 5, 9 and 14 minutes when it passed, then 15, 17
-    # and 20 once two more projects joined the route sweep. 45 leaves real
-    # headroom while still catching a run that has genuinely hung.
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4

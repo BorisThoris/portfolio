@@ -8,6 +8,8 @@
     "prebuild": "node scripts/build-previews.mjs",
     "dev": "vite",
     "build": "tsc -b && vite build && node scripts/build-pages.mjs && node scripts/build-media-delivery.mjs && node scripts/optimize-dist-images.mjs",
+    "numbers": "node scripts/refresh-traction.mjs --write --force && node scripts/refresh-stores.mjs --write && node scripts/check-deployments.mjs --write --force",
+    "test:numbers": "node --test scripts/stores.test.mjs",
     "test:toys": "node --test --no-warnings scripts/toys.test.mjs",
     "test:media": "node --test scripts/media-delivery.test.mjs scripts/media-overrides.test.mjs",
     "preview": "vite preview",

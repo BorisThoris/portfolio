@@ -136,6 +136,7 @@ export function formatCount(value, style = 'exact') {
 }
 
 const report = [];
+let answered = 0;
 async function refresh(stat, where) {
   if (!stat.source) return;
   const sources = [['value', stat.source], ...Object.entries(stat.parts ?? {}).map(([name, part]) => [name, part])];
@@ -144,6 +145,7 @@ async function refresh(stat, where) {
     const previous = stat.counts[name];
     try {
       const result = await resolvers[source.type](source, previous);
+      answered += 1;
       // A partial answer (some YouTube videos only from the stored counts) is not a
       // fresh confirmation of the whole figure: keep the older date until every part
       // has been confirmed together.
@@ -185,4 +187,9 @@ if (write && next !== raw) {
   console.log(`Wrote src/project-traction.json (as of ${data.asOf}).`);
 } else if (!write) {
   console.log('Dry run: nothing written.');
+}
+// Every source silent means the counting itself is broken: say so instead of passing.
+if (!answered) {
+  console.log('::error::no traction source answered');
+  process.exitCode = 1;
 }

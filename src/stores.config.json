@@ -1,0 +1,19 @@
+{
+  "steam": { "developer": "Boris Bostandzhiev", "projects": { "5664040": "voxshift" } },
+  "itch": {
+    "profile": "https://boristhoris.itch.io/",
+    "projects": {
+      "voicedrift": "voxshift",
+      "bbeats": "bbeats",
+      "bob-ball": "bobball",
+      "la-frontend-gta-san-andreas": "gta-sa-mod",
+      "personal-fleet": "gta-sa-mod",
+      "memory-dungeon": "memory-dungeon",
+      "nfsmw-dynamic-damage": "dynamic-damage",
+      "ringer-3d": "ringer3d",
+      "shar-first-person": "first-person-mods",
+      "skillball": "skillball",
+      "zhiviyat-um": "vyb-chess"
+    }
+  }
+}

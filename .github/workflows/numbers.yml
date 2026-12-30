@@ -1,0 +1,74 @@
+# Counts the figures the site shows and commits them, which makes Cloudflare rebuild it:
+#   src/project-traction.json   Nexus downloads, YouTube views, Reddit votes
+#   src/project-stores.json     Steam and itch.io: price, reviews, curators, Workshop, day by day
+#   src/project-health.json     does each public demo still answer?
+#
+# Each counter runs even when another failed, and keeps its last good figure for a source that
+# did not answer. The run goes red when a counter could read nothing, so a stop gets noticed.
+#
+# Optional secrets: ITCH_API_KEY adds itch.io views and downloads (itch.io > Settings > API keys),
+# YOUTUBE_API_KEY makes the older videos' counts exact.
+name: Count the numbers
+
+on:
+  schedule:
+    # Twice a day, so one missed run never costs a day.
+    - cron: '41 5,17 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: count-the-numbers
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  count:
+    name: Nexus, YouTube, Reddit, Steam, itch.io and the live demos
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ITCH_API_KEY: ${{ secrets.ITCH_API_KEY }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Downloads, views and votes
+        id: traction
+        continue-on-error: true
+        run: node scripts/refresh-traction.mjs --write --force
+
+      - name: Steam and itch.io
+        id: stores
+        continue-on-error: true
+        run: node scripts/refresh-stores.mjs --write
+
+      # A demo counts as down after two failed days, so this one keeps to once a day.
+      - name: Live demos
+        id: health
+        continue-on-error: true
+        run: node scripts/check-deployments.mjs --write
+
+      - name: Commit what changed
+        run: |
+          git config user.name "project-meta bot"
+          git config user.email "project-meta-bot@users.noreply.github.com"
+          git add src/project-traction.json src/project-stores.json src/project-health.json
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "Count the numbers [meta-bot]"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git fetch origin master
+            git rebase -X theirs origin/master || { git rebase --abort; exit 1; }
+          done
+          exit 1
+
+      - name: Say which counter failed
+        if: steps.traction.outcome == 'failure' || steps.stores.outcome == 'failure' || steps.health.outcome == 'failure'
+        run: |
+          echo "::error::traction ${{ steps.traction.outcome }}, stores ${{ steps.stores.outcome }}, demos ${{ steps.health.outcome }}"
+          exit 1

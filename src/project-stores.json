@@ -1,0 +1,254 @@
+{
+ "asOf": "2026-12-30",
+ "steam": [
+  {
+   "key": "5664040",
+   "id": "5664040",
+   "title": "VoiceDrift",
+   "url": "https://store.steampowered.com/app/5664040/",
+   "price": "$5.59",
+   "fullPrice": "$6.99",
+   "discount": 20,
+   "released": "Dec 28, 2026",
+   "demo": true,
+   "figures": {
+    "reviews": 0,
+    "positive": 0,
+    "curators": 1,
+    "updates": 5,
+    "workshopItems": 12,
+    "workshopSubscriptions": 80
+   },
+   "latest": {
+    "title": "1.6.1: Your voice is a desktop pet now",
+    "date": "2026-12-30"
+   },
+   "checked": "2026-12-30",
+   "project": "voxshift"
+  }
+ ],
+ "itch": [
+  {
+   "key": "la-frontend-gta-san-andreas",
+   "id": "5289507",
+   "title": "LA Frontend - Midnight Club-inspired Menu for GTA San Andreas",
+   "url": "https://boristhoris.itch.io/la-frontend-gta-san-andreas",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "gta-sa-mod"
+  },
+  {
+   "key": "ringer-3d",
+   "id": "5268424",
+   "title": "Ringer 3D 🔮 [NEW]",
+   "url": "https://boristhoris.itch.io/ringer-3d",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "ringer3d"
+  },
+  {
+   "key": "nfsmw-dynamic-damage",
+   "id": "5249697",
+   "title": "NFS Dynamic Damage - Most Wanted, Carbon, ProStreet",
+   "url": "https://boristhoris.itch.io/nfsmw-dynamic-damage",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "dynamic-damage"
+  },
+  {
+   "key": "shar-first-person",
+   "id": "5244032",
+   "title": "The Simpsons: Hit & Run - First Person Mod",
+   "url": "https://boristhoris.itch.io/shar-first-person",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "first-person-mods"
+  },
+  {
+   "key": "voicedrift",
+   "id": "5243754",
+   "title": "VoiceDrift – Real-Time Voice Changer & Soundboard",
+   "url": "https://boristhoris.itch.io/voicedrift",
+   "price": "$5.99",
+   "fullPrice": "$9.99",
+   "discount": 40,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "voxshift"
+  },
+  {
+   "key": "personal-fleet",
+   "id": "5229212",
+   "title": "Personal Fleet — Specialist Garages for GTA San Andreas",
+   "url": "https://boristhoris.itch.io/personal-fleet",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "gta-sa-mod"
+  },
+  {
+   "key": "zhiviyat-um",
+   "id": "5150542",
+   "title": "Живият Ум — The Scissors Principle",
+   "url": "https://boristhoris.itch.io/zhiviyat-um",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "vyb-chess"
+  },
+  {
+   "key": "bob-ball",
+   "id": "5137844",
+   "title": "bob.ball",
+   "url": "https://boristhoris.itch.io/bob-ball",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "bobball"
+  },
+  {
+   "key": "bbeats",
+   "id": "5135163",
+   "title": "BBeats: Beat Maker Studio",
+   "url": "https://boristhoris.itch.io/bbeats",
+   "price": "$9.99",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "bbeats"
+  },
+  {
+   "key": "memory-dungeon",
+   "id": "5135053",
+   "title": "Memory Dungeon",
+   "url": "https://boristhoris.itch.io/memory-dungeon",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "memory-dungeon"
+  },
+  {
+   "key": "skillball",
+   "id": "5134417",
+   "title": "SkillBall",
+   "url": "https://boristhoris.itch.io/skillball",
+   "price": "Free",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-30",
+   "project": "skillball"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-30",
+   "steam:5664040": {
+    "reviews": 0,
+    "positive": 0,
+    "curators": 1,
+    "updates": 5,
+    "workshopItems": 12,
+    "workshopSubscriptions": 80
+   },
+   "itch:la-frontend-gta-san-andreas": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:ringer-3d": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:nfsmw-dynamic-damage": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:shar-first-person": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:voicedrift": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:personal-fleet": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:zhiviyat-um": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:bob-ball": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:bbeats": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:memory-dungeon": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:skillball": {
+    "rating": null,
+    "ratings": 0
+   }
+  }
+ ]
+}
