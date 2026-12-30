@@ -76,18 +76,18 @@ export const caseStudies: CaseStudy[] = [
     projectSlug: 'bobball',
   },
   {
-    slug: 'vyb-chess-reader',
-    title: 'A reading app that scrolled at 7 frames a second',
-    kicker: 'Main-thread work and a browser race in the first edition of The Living Mind',
+    slug: 'living-mind-newcomers',
+    title: 'Eighteen chess scenes, and a beginner who understood none of them',
+    kicker: 'Making The Living Mind, a chess manga in Rust, readable for someone who only knows the moves',
     problem:
-      'This is about the first edition of The Living Mind (Живият ум), before it became the manga: a chess book in React that you read and played through in the browser, and that remembered your reading position. On a slow device continuous scrolling ran at 7 frames a second, and after a reload the restored page would sit still on your line, then jump about 300 pixels on its own.',
+      'The first cut of The Living Mind looked right and said very little. Shown the pictures of one scene, a viewer who knew how the pieces move and nothing else could not say who had which colour, who was winning, what was threatened or why the move worked: “23…Qd6 is code to me.” The numbers agreed. 200 of the 375 panels used the same three camera angles, every capture was the same burst of splinters, and none of the players had a face.',
     approach:
-      'The jitter came from saving the reading position on every scrolled frame: each one built a fresh location object, put it in React state and wrote localStorage synchronously, re-rendering the whole section and blocking the main thread sixty times a second. The exact position now lives in a ref, state only changes on a new block or a 5% move within one, and storage is written when scrolling rests, when the page hides and on entering a section. Figures take their size from the content manifest, so a loading image no longer shifts the page.',
+      'I made “can a newcomer follow it?” something to measure. A script pictures each of the 18 scenes in order, and viewers who have never seen the game answer eight questions from the pictures alone, from who has which colour to why the move works. After what they missed, every move is told in plain words with a small board beside it, each kind of piece moves and strikes in its own way, the players have pixel faces, and the board shows step by step why the move works. The viewers were AI agents reading still pictures, not people, so this finds what is unclear; it does not replace a test with real beginners.',
     hardPart:
-      'The jump was the browser, not the app. history.scrollRestoration was still "auto" while the document loaded, so the browser queued its own replay of the old scroll offset and applied it whenever the page first grew tall enough — on a loaded machine, seconds after the app had already restored the reader’s line. React did set it to "manual", but from an effect, which runs after first paint and after the browser had scheduled its replay. The fix moves that one assignment into the inline boot script in index.html, before any content exists, so the replay is never scheduled at all.',
+      'Between two rounds I added a line that says when nothing of yours is in danger. It read well and was wrong on 12 of the 18 boards, and two of three viewers doubted it. A friendly sentence that is false is worse than none, so that round was not counted. The page now works the danger out from the position itself, and a test holds the sentence to what is really on the board.',
     outcome:
-      'Scrolling on the same CPU throttle went from 7 to 30 frames a second with long-task time nearly halved. Traced at 4× CPU throttle on a slow network, the scroll position now moves exactly once, before first paint, and never again.',
-    tags: ['React', 'Performance', 'Browser internals', 'Android TWA'],
+      'Clear answers went from 131 to 139 of 144, and the last round only counted an answer when it was also right. No scene scored below 7 of 8. The game is one Rust program drawn with wgpu: a download for Windows and Linux, and a web page of about 2 MB.',
+    tags: ['Rust', 'wgpu', 'WebAssembly', 'Testing'],
     projectSlug: 'vyb-chess',
   },
   {
