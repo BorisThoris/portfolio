@@ -135,7 +135,7 @@ export const caseStudies: CaseStudy[] = [
     tags: ['Bash', 'Playwright', 'Android', 'Termux', 'Distributed systems'],
   },
   {
-    slug: 'voxshift',
+    slug: 'voicedrift',
     title: 'A voice changer that lives inside the Windows audio engine',
     kicker: 'Real-time DSP as an audio processing object',
     problem:
@@ -147,7 +147,7 @@ export const caseStudies: CaseStudy[] = [
     outcome:
       'The same audio is rendered through the JavaScript core and the C++ core and has to match sample for sample, so the two implementations cannot quietly drift apart. The effects are patched before they are built, and a test renders each one four times and requires identical output; it fails on the unpatched build. A heartbeat returns the microphone to normal within two seconds if the app dies.',
     tags: ['C++', 'Electron', 'DSP', 'Windows audio', 'Native addons'],
-    projectSlug: 'voxshift',
+    projectSlug: 'voicedrift',
   },
   {
     slug: 'first-person-core',

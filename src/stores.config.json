@@ -1,9 +1,9 @@
 {
-  "steam": { "developer": "Boris Bostandzhiev", "projects": { "5664040": "voxshift" } },
+  "steam": { "developer": "Boris Bostandzhiev", "projects": { "5664040": "voicedrift" } },
   "itch": {
     "profile": "https://boristhoris.itch.io/",
     "projects": {
-      "voicedrift": "voxshift",
+      "voicedrift": "voicedrift",
       "bbeats": "bbeats",
       "bob-ball": "bobball",
       "la-frontend-gta-san-andreas": "gta-sa-mod",

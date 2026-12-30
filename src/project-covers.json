@@ -1,5 +1,5 @@
 {
-  "_note": "The best picture of each project, chosen by eye on 2026-11-12. Cards, index rows, tiles and link previews use it first; a project's own video player keeps its trailer poster. Paths are under public/.",
+  "_note": "The best picture of each project, chosen by eye on 2026-12-30. Rooms, cards, tiles and link previews use it first; a project's own video player keeps its trailer poster. Pictures in /rooms are real captures of the running app. Paths are under public/.",
   "cross-repo-libs": "/project-shots/cross-repo-libs/stable/card.jpg",
   "runner-score-arcade": "/project-shots/runner-score-arcade/stable/card.jpg",
   "cat-world": "/project-shots/cat-world/stable/card.jpg",
@@ -14,5 +14,15 @@
   "helloword": "/native/helloword/donut-spacing-4.png",
   "bean-tapper-arena": "/native/bean-tapper-arena/bean-tapper-station.png",
   "spherecam": "/native/spherecam/every-seat.jpg",
-  "skillball": "/project-shots/skillball/stable/card.jpg"
+  "skillball": "/rooms/skillball.webp",
+  "voicedrift": "/rooms/voicedrift.webp",
+  "bbeats": "/rooms/bbeats.webp",
+  "bobball": "/rooms/bobball.webp",
+  "bostan": "/rooms/bostan.webp",
+  "dynamic-damage": "/rooms/dynamic-damage.webp",
+  "last-levee": "/rooms/last-levee.webp",
+  "memory-dungeon": "/rooms/memory-dungeon.webp",
+  "ringer3d": "/rooms/ringer3d.webp",
+  "threejs-gem-dungeon-editor": "/rooms/threejs-gem-dungeon-editor.webp",
+  "vyb-chess": "/rooms/vyb-chess.webp"
 }

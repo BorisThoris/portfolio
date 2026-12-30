@@ -926,18 +926,74 @@
     "videos": [],
     "captureNote": "Verified native scene screenshots captured on 2026-10-08."
   },
-  "voxshift": {
+  "voicedrift": {
     "kind": "native",
-    "label": "Windows desktop app and audio plug-in",
-    "status": "Verified by running the signal-processing suite: 14 of 14 tests pass.",
-    "environment": "Windows 10 or 11, Node.js 22.12 or newer; the microphone plug-in additionally needs MSVC to build",
-    "instructions": "npm ci\nnode --test test/dsp.test.mjs",
+    "label": "Windows and Linux app on Steam",
+    "status": "Released on Steam on 28 December 2026, with a free demo. Also on itch.io.",
+    "environment": "Windows 10 or 11, or Linux",
+    "instructions": "Try the free demo on Steam, or buy it on Steam or itch.io.",
     "sourceUrl": "",
-    "sourceStatus": "Private source; no public source download.",
-    "images": [],
-    "videos": [],
-    "captureNote": "No desktop window screenshot: this project is audio, and its behaviour is only meaningful as measurements. The transcript is verbatim output from the real signal-processing suite, which asserts that pitch shifting leaves the formants in place and that a whisper keeps the vowel.",
-    "transcriptUrl": "/native/voxshift/transcript.txt"
+    "sourceStatus": "Private source; the app is sold on Steam and itch.io.",
+    "images": [
+      {
+        "profile": "native-poster",
+        "path": "/native/voicedrift/cover.webp",
+        "caption": "The cast of VoiceDrift",
+        "width": 920,
+        "height": 430
+      },
+      {
+        "profile": "native-gallery",
+        "path": "/native/voicedrift/voices.webp",
+        "caption": "The voice catalogue",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "native-gallery",
+        "path": "/native/voicedrift/sound-pads.webp",
+        "caption": "Sound pads",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "native-gallery",
+        "path": "/native/voicedrift/views.webp",
+        "caption": "Spectrum, pitch and waveform, live",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "native-gallery",
+        "path": "/native/voicedrift/words-in-your-voice.webp",
+        "caption": "Words and pictures drawn into the spectrogram of your voice",
+        "width": 1560,
+        "height": 878
+      },
+      {
+        "profile": "native-gallery",
+        "path": "/native/voicedrift/vst-rack.webp",
+        "caption": "VST3 effects, bundled or your own",
+        "width": 1560,
+        "height": 878
+      },
+      {
+        "profile": "native-gallery",
+        "path": "/native/voicedrift/night-shift.webp",
+        "caption": "Key art",
+        "width": 1920,
+        "height": 620
+      }
+    ],
+    "videos": [
+      {
+        "title": "VoiceDrift trailer",
+        "url": "https://www.youtube.com/watch?v=YhVkVr9sEl0",
+        "kind": "youtube"
+      }
+    ],
+    "captureNote": "The transcript is verbatim output of the signal-processing tests, which assert that pitch shifting leaves the formants in place and that a whisper keeps the vowel.",
+    "transcriptUrl": "/native/voicedrift/transcript.txt"
   },
   "first-person-core": {
     "kind": "native",

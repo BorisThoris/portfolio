@@ -8,7 +8,7 @@ Git-backed portfolio for Boris Bostandzhiev's projects, published at https://bor
 
 Downloadable examples include the Java application and the Unity Recorder Windows player. Private project source is not included in public downloads. Larger native builds are not advertised as public downloads until a download host exists. Newly recovered browser apps remain marked locally verified until a public deployment URL is available.
 
-After changing the catalog or native media, run `npm run build`, `npm run check:ui`, and `npm run check:native`. Keep screenshots, transcript labels and runtime instructions faithful to the original application. Do not substitute a web recreation for native verification.
+After changing the catalog or native media, run `npm run build` and `npm run check`. Keep screenshots, transcript labels and runtime instructions faithful to the original application. Do not substitute a web recreation for native verification.
 
 ## Run
 
@@ -54,10 +54,15 @@ Each project has a stable port in `src/project-data.json`; avoid starting multip
 
 ## Design
 
-The site is one design system: tokens and rules in [docs/DESIGN.md](docs/DESIGN.md),
-enforced by `src/styles.css`. Pages live in `src/pages/`, the pieces they share
-in `src/components/`, the curated copy in `src/content/`, and everything a
-project says about itself comes through the meta sync (below), never by hand.
+The page is a building in Sofia, painted pixel by pixel in the browser: the roof at
+the visitor's own hour, a lift, and a floor for each part of the portfolio. The
+rules are in [docs/DESIGN.md](docs/DESIGN.md).
+
+- `src/pixel/`: the engine (`surface.ts` paints, `stage.ts` keeps the clock, sky and
+  sound, `PixelView.tsx` puts a scene on the page) and `scenes/`, one file a picture.
+- `src/site/`: the pages and `site.css`. `src/toys/`: working ports on four project pages.
+- `src/content/`: the copy. Everything a project says about itself comes through the
+  meta sync (below), never by hand.
 
 ## Project media
 
@@ -73,7 +78,7 @@ screenshots without generated montage films.
 
 ## Repo Analysis And Ranking
 
-The home page features five editorially selected projects and a searchable catalogue of all visible projects. The shortlist lives in `src/content/home.ts`. Ranking metadata lives in `src/repo-analysis.json`; local run/build metadata stays in `src/project-data.json`.
+The home page gives eleven projects a room of their own (`src/pixel/scenes/index.ts`) and lists every visible project on the Everything floor. Ranking metadata lives in `src/repo-analysis.json`; local run/build metadata stays in `src/project-data.json`.
 
 Scan every directory under `C:\Users\Gaming PC\Desktop\Repos` and compare it against the curated scoring:
 
@@ -172,10 +177,16 @@ The earlier direct-upload Pages project is no longer the canonical link. The bui
 npm ci
 npm run build
 npx playwright install chromium
-npm run check:ui
+npm run check
 ```
 
-The browser smoke check starts its own production preview on port 4187. On Windows it uses installed Chrome; CI uses bundled Chromium. Screenshots, accessibility results, and a print preview are saved to `output/playwright/`. `.github/workflows/verify.yml` runs the same checks for pushes and pull requests.
+`npm run check` serves the build itself and opens it like a visitor: five screen sizes and skies, every project page on a phone and a desktop, accessibility, every room by keyboard, held motion, links into the page, and the cost of a frame. To use the installed Chrome and the GPU, set `BROWSER_CHANNEL=chrome` and `BROWSER_ARGS`. `.github/workflows/verify.yml` runs the same checks by hand.
+
+`npm run social:home` films the link-preview picture from the built roof.
+
+## Numbers
+
+`.github/workflows/numbers.yml` counts twice a day: Nexus Mods, YouTube and Reddit into `src/project-traction.json`, Steam and itch.io into `src/project-stores.json`, and which demos answer into `src/project-health.json`. `src/stores.config.json` says which listing belongs to which project. A counter that fails keeps its last figure and turns the job red. itch.io views and downloads need the secret `ITCH_API_KEY`.
 
 Project previews are generated before dev/build into the ignored `public/project-previews/` directory. The cache is keyed by each original image's content. The production build generates static HTML metadata for every known route, a sitemap, robots.txt, and a real 404 page. Cloudflare's native file routing serves these pages; do not add a catch-all rewrite to `/index.html`, which would override their metadata.
 

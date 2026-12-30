@@ -1,8 +1,8 @@
 // The project-page toys port real programs; hold them to those programs' own output.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { integerFit } from "../src/ui/project/toys/integerFit.ts";
-import { RandomGen, pyFloat, round2 } from "../src/ui/project/toys/weightedDraw.ts";
+import { integerFit } from "../src/toys/integerFit.ts";
+import { RandomGen, pyFloat, round2 } from "../src/toys/weightedDraw.ts";
 
 test("Integer Fit matches every row of the IntegerFit demo transcript", () => {
   const rows = {

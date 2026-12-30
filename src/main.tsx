@@ -1,57 +1,46 @@
-import React, { Suspense, lazy } from "react";
+import React, { lazy, Suspense } from "react";
 import ReactDOM from "react-dom/client";
-// First, so every page stylesheet can override the base rules.
-import "./ui/base.css";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
-import { HomePage } from "./ui/home/HomePage";
-import { NotFoundPage } from "./ui/NotFoundPage";
-import { RouteEffects } from "./components/RouteEffects";
-import { Aura } from "./ui/aura/Aura";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import "@fontsource/jersey-10/latin-400.css";
+import "@fontsource-variable/onest";
+import "./site/site.css";
+import { applySky } from "./pixel/stage";
+import { Home } from "./site/Home";
+import { NotFound } from "./site/NotFound";
+import { RouteEffects } from "./site/RouteEffects";
 
-const ProjectPage = lazy(() => import("./ui/project/ProjectPage").then((module) => ({ default: module.ProjectPage })));
-const CvPrintPage = lazy(() => import("./pages/CvPrintPage").then((module) => ({ default: module.CvPrintPage })));
+const ProjectPage = lazy(() => import("./site/ProjectPage").then((module) => ({ default: module.ProjectPage })));
+const CvPage = lazy(() => import("./site/CvPage").then((module) => ({ default: module.CvPage })));
 
-class PageErrorBoundary extends React.Component<{ children: React.ReactNode }, { failed: boolean }> {
+class Net extends React.Component<{ children: React.ReactNode }, { failed: boolean }> {
   state = { failed: false };
-  static getDerivedStateFromError() {
-    return { failed: true };
-  }
+  static getDerivedStateFromError() { return { failed: true }; }
   render() {
-    if (this.state.failed)
-      return (
-        <main className="empty-page">
-          <p className="label">Something didn’t load</p>
-          <h1>Let’s try that again.</h1>
-          <p>A connection or update may have interrupted this page.</p>
-          <button className="btn btn--primary" onClick={() => window.location.reload()}>Reload page</button>
-          <a className="link" href="/">Return home</a>
-        </main>
-      );
-    return this.props.children;
+    if (!this.state.failed) return this.props.children;
+    return (
+      <main className="project"><h1>This page did not load</h1><p>The connection dropped, or the site was updated a moment ago.</p>
+        <div className="actions"><button type="button" className="button button--main" onClick={() => window.location.reload()}>Load it again</button><a className="button" href="/">Back to the start</a></div></main>
+    );
   }
 }
 
-function App() {
-  return (
-    <PageErrorBoundary>
-      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-        <Aura />
-        <Suspense fallback={<main className="empty-page" role="status">Loading page…</main>}>
+applySky();
+window.setInterval(applySky, 60_000);
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <React.StrictMode>
+    <Net>
+      <BrowserRouter>
+        <Suspense fallback={<main className="project" role="status">Loading…</main>}>
           <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/cv-print" element={<CvPrintPage />} />
+            <Route path="/" element={<Home />} />
+            <Route path="/cv-print" element={<CvPage />} />
+            <Route path="/projects/voxshift" element={<Navigate to="/projects/voicedrift" replace />} />
             <Route path="/projects/:slug" element={<ProjectPage />} />
-            <Route path="*" element={<NotFoundPage />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
           <RouteEffects />
         </Suspense>
       </BrowserRouter>
-    </PageErrorBoundary>
-  );
-}
-
-ReactDOM.createRoot(document.getElementById("root")!).render(
-  <React.StrictMode>
-    <App />
+    </Net>
   </React.StrictMode>,
 );

@@ -7,7 +7,7 @@ const site = "https://boris-portfolio-git.pages.dev";
 // once: without them the fallback fonts wrap the hero differently and the page
 // jumps when the real fonts arrive.
 const fontPreloads = (await fs.readdir(path.join(root, "assets")))
-  .filter((file) => /^(geist|caveat)-latin-wght-normal-.*\.woff2$/.test(file))
+  .filter((file) => /^(jersey-10-latin-400|onest-latin-wght)-normal-.*\.woff2$/.test(file))
   .map((file) => `<link rel="preload" as="font" type="font/woff2" href="/assets/${file}" crossorigin />`)
   .join("");
 const template = (await fs.readFile(path.join(root, "index.html"), "utf8"))
@@ -30,26 +30,14 @@ const escape = (text) =>
     .replaceAll('"', "&quot;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;");
-// The home hero plays the first featured project with a landscape video (same rule
-// as HomePage's reel); preload that video's poster rather than a preview it doesn't show.
-const featuredSlugs = [...(await fs.readFile("src/content/home.ts", "utf8"))
-  .match(/featuredSlugs = \[([\s\S]*?)\]/)[1].matchAll(/"([^"]+)"/g)].map((match) => match[1]);
-const homeMedia = effectiveMedia(
-  JSON.parse(await fs.readFile("src/project-details.json", "utf8")),
-  JSON.parse(await fs.readFile("src/project-media-overrides.json", "utf8")),
-  access);
-const ratio = (clip) => clip.width > 0 && clip.height > 0 ? clip.width / clip.height : clip.orientation === "portrait" ? 9 / 16 : clip.orientation === "square" ? 1 : 16 / 9;
-const reelPoster = featuredSlugs.map((slug) => {
-  const media = homeMedia[slug] ?? {};
-  const clips = [...(media.trailers ?? []).map((clip) => ({ ...clip, kind: "video" })), ...(media.videos ?? []).map((clip) => ({ ...clip, kind: clip.kind ?? "link" }))];
-  return clips.find((clip) => clip.kind === "video" && ratio(clip) >= 1)?.poster;
-}).find(Boolean);
+// Projects with a painted room need no picture before the first paint.
+const painted = new Set([...(await fs.readFile("src/pixel/scenes/index.ts", "utf8")).match(/rooms[^{]*\{([\s\S]*?)\}/)[1].matchAll(/"?([a-z0-9-]+)"?\s*(?::|,)/g)].map((match) => match[1]));
 const routes = [
   {
     route: "/",
     title: "Boris Bostandzhiev | Full-stack Engineer & Creative Developer",
     description:
-      "Boris Bostandzhiev is a full-stack engineer in Sofia. See his product work, browser music tools, games, and 3D projects.",
+      "Boris Bostandzhiev is a full-stack engineer in Sofia. See VoiceDrift on Steam, his games, music tools and mods, and his product work.",
   },
   {
     route: "/cv-print",
@@ -68,23 +56,18 @@ for (const { route, title, description, project } of routes) {
   const entry = access[project?.slug];
   const availability = entry ? `<section><h2>${escape(entry.label)}</h2><p>${escape(entry.status)}</p><p>Environment: ${escape(entry.environment)}</p><pre>${escape(entry.instructions)}</pre>${entry.downloadUrl ? `<p><a href="${escape(entry.downloadUrl)}">${escape(entry.downloadLabel || "Download")}</a></p>` : ""}</section>` : "";
   const cover = project ? covers[project.slug] : undefined;
-  const image = cover ? `${site}${cover}` : entry?.kind === "web" && entry.images[0]?.path ? `${site}${entry.images[0].path}` : entry && entry.kind !== "web" ? `${site}${entry.images[0]?.path ?? "/social-preview-v5.png"}` : project?.screenshot
+  const image = cover ? `${site}${cover}` : entry?.kind === "web" && entry.images[0]?.path ? `${site}${entry.images[0].path}` : entry && entry.kind !== "web" ? `${site}${entry.images[0]?.path ?? "/social-preview-v6.png"}` : project?.screenshot
     ? `${site}${project.screenshot}`
-    : `${site}/social-preview-v5.png`;
+    : `${site}/social-preview-v6.png`;
   let html = template.replace(
     /<title>.*?<\/title>/s,
     `<title>${escape(title)}</title>`,
   );
   html = html.replace(
     /<link data-project-preload[^>]*>/,
-    route === "/cv-print"
-      ? ""
-      : route === "/" && reelPoster
-        // Below 1001px (one column) the reel sits under the first screen; don't let it compete with the script there.
-        ? `<link rel="preload" as="image" href="${escape(reelPoster)}" media="(min-width: 1001px)" fetchpriority="high" />`
-      : entry && entry.kind !== "web"
-        ? `<link rel="preload" as="image" href="${escape(entry.images[0]?.path ?? "/project-shots/native-placeholder.svg")}" fetchpriority="high" />`
-        : `<link rel="preload" as="image" href="/project-previews/${project?.slug ?? "bbeats"}-960.webp" imagesrcset="/project-previews/${project?.slug ?? "bbeats"}-480.webp 480w, /project-previews/${project?.slug ?? "bbeats"}-960.webp 960w, /project-previews/${project?.slug ?? "bbeats"}-1600.webp 1600w" imagesizes="${project ? "(max-width: 760px) 100vw, 1280px" : "(max-width: 480px) 100vw, (max-width: 760px) 70vw, 50vw"}" fetchpriority="high" />`,
+    !project ? (route === "/" ? template.match(/<link data-project-preload[^>]*>/)[0] : "")
+      : painted.has(project.slug) ? ""
+      : `<link rel="preload" as="image" href="/project-previews/${project.slug}-960.webp" fetchpriority="high" />`,
   );
   const setMeta = (attribute, name, content) => {
     const pattern = new RegExp(
@@ -107,7 +90,7 @@ for (const { route, title, description, project } of routes) {
       `${prefix}:image:alt`,
       project
         ? entry?.transcriptUrl ? `${project.title}: captured console output` : entry && entry.kind !== "web" && !entry.images.length ? `${project.title}: capture unavailable` : `${project.title} screenshot`
-        : "Selected work by Boris Bostandzhiev",
+        : "Pixel-art Sofia with the name Boris Bostandzhiev as rooftop letters",
     );
   }
   setMeta("property", "og:url", `${site}${route}`);

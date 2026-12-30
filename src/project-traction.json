@@ -1658,7 +1658,7 @@
         }
       ]
     },
-    "voxshift": {
+    "voicedrift": {
       "stats": [
         {
           "value": "128",
@@ -1773,6 +1773,10 @@
         }
       ],
       "links": [
+        {
+          "label": "VoiceDrift on Steam",
+          "url": "https://store.steampowered.com/app/5664040/"
+        },
         {
           "label": "VoiceDrift on itch.io",
           "url": "https://boristhoris.itch.io/voicedrift"

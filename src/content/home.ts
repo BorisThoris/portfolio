@@ -2,7 +2,7 @@ export const home = {
   role: "Full-stack engineer · Sofia",
   headline: ["I build software.", "Some of it gets weird."],
   introduction:
-    "Risk and product software at Man Group by day. After hours: browser games, a music workstation, crash physics for 2000s racing games, and the infrastructure that keeps all of it online.",
+    "Risk and product software at Man Group by day. After hours: a voice changer that is out on Steam, browser games, a music studio, and crash damage for racing games from the 2000s.",
   problemsIntro:
     "Ten problems from the commit history, each one diagnosed and measured: what was wrong, what fixed it, and how I know it works.",
   workIntro:
@@ -17,6 +17,7 @@ export const home = {
 // The dated log of recent releases at the top of the work column: proof that the
 // work is current. Newest first, five entries, real release dates only.
 export const shipped = [
+  { date: "2026-12-28", title: "VoiceDrift on Steam: a live voice changer and soundboard", kind: "Desktop app", slug: "voicedrift" },
   { date: "2026-11-21", title: "BBeats on itch.io: the desktop studio, with a free browser demo", kind: "Music studio", slug: "bbeats" },
   { date: "2026-11-10", title: "Bostan opens its own checkout", kind: "Storefront", slug: "bostan" },
   { date: "2026-11-07", title: "Dynamic Damage for NFS Most Wanted, Carbon and ProStreet", kind: "Game mod", slug: "dynamic-damage" },
@@ -24,11 +25,6 @@ export const shipped = [
   { date: "2026-11-02", title: "LA Frontend for GTA San Andreas", kind: "Game mod", slug: "gta-sa-mod" },
 ];
 
-// Editorial selection is independent of generated repo rankings.
-export const featuredSlugs = [
-  "bobball",
-  "memory-dungeon",
-  "bbeats",
-  "skillball",
-  "vyb-chess",
-];
+// Editorial selection, independent of the generated repo rankings: the résumé and the
+// no-JavaScript page lead with these.
+export const featuredSlugs = ["voicedrift", "bobball", "memory-dungeon", "bbeats", "skillball", "vyb-chess"];

@@ -2,7 +2,6 @@
 // the public product context behind each role, the capability map and the
 // contact links. Copy lives here, not in components.
 
-import { FileText, Github, Linkedin, Mail, Phone } from 'lucide-react';
 import { Project, showcaseProjects } from '../projects';
 
 export type Experience = {
@@ -495,28 +494,23 @@ export const contactLinks = [
   {
     label: 'GitHub',
     href: 'https://github.com/BorisThoris',
-    icon: Github,
     external: true
   },
   {
     label: 'LinkedIn',
     href: 'https://www.linkedin.com/in/boris-bostandzhiev/',
-    icon: Linkedin,
     external: true
   },
   {
     label: 'CV',
-    href: '/cv-print',
-    icon: FileText
+    href: '/cv-print'
   },
   {
     label: 'Email',
-    href: 'mailto:borisbostandzhiev@yahoo.com',
-    icon: Mail
+    href: 'mailto:borisbostandzhiev@yahoo.com'
   },
   {
     label: '+359 89 702 3731',
-    href: 'tel:+359897023731',
-    icon: Phone
+    href: 'tel:+359897023731'
   }
 ];
