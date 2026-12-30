@@ -14,10 +14,10 @@
    "figures": {
     "reviews": 0,
     "positive": 0,
-    "curators": 1,
+    "curators": 2,
     "updates": 5,
     "workshopItems": 12,
-    "workshopSubscriptions": 80
+    "workshopSubscriptions": 82
    },
    "latest": {
     "title": "1.6.1: Your voice is a desktop pet now",
@@ -121,9 +121,9 @@
   {
    "key": "zhiviyat-um",
    "id": "5150542",
-   "title": "Живият Ум — The Scissors Principle",
+   "title": "The Living Mind: Chess History Retold",
    "url": "https://boristhoris.itch.io/zhiviyat-um",
-   "price": "Free",
+   "price": "$4.99",
    "fullPrice": null,
    "discount": 0,
    "figures": {
@@ -200,10 +200,10 @@
    "steam:5664040": {
     "reviews": 0,
     "positive": 0,
-    "curators": 1,
+    "curators": 2,
     "updates": 5,
     "workshopItems": 12,
-    "workshopSubscriptions": 80
+    "workshopSubscriptions": 82
    },
    "itch:la-frontend-gta-san-andreas": {
     "rating": null,
