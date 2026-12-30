@@ -77,12 +77,12 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: 'living-mind-newcomers',
-    title: 'Eighteen chess scenes, and a beginner who understood none of them',
+    title: 'A chess scene a beginner could not follow',
     kicker: 'Making The Living Mind, a chess manga in Rust, readable for someone who only knows the moves',
     problem:
       'The first cut of The Living Mind looked right and said very little. Shown the pictures of one scene, a viewer who knew how the pieces move and nothing else could not say who had which colour, who was winning, what was threatened or why the move worked: “23…Qd6 is code to me.” The numbers agreed. 200 of the 375 panels used the same three camera angles, every capture was the same burst of splinters, and none of the players had a face.',
     approach:
-      'I made “can a newcomer follow it?” something to measure. A script pictures each of the 18 scenes in order, and viewers who have never seen the game answer eight questions from the pictures alone, from who has which colour to why the move works. After what they missed, every move is told in plain words with a small board beside it, each kind of piece moves and strikes in its own way, the players have pixel faces, and the board shows step by step why the move works. The viewers were AI agents reading still pictures, not people, so this finds what is unclear; it does not replace a test with real beginners.',
+      'First the scenes were rebuilt: every move is told in plain words with a small board beside it, each kind of piece moves and strikes in its own way, the players have pixel faces, and the board shows step by step why the move works. Then I made “can a newcomer follow it?” something to measure. A script pictures each of the 18 scenes in order, and viewers who have never seen the game answer eight questions from the pictures alone, from who has which colour to why the move works. The texts were improved after each round, always with new viewers. The viewers were AI agents reading still pictures, not people, so this finds what is unclear; it does not replace a test with real beginners.',
     hardPart:
       'Between two rounds I added a line that says when nothing of yours is in danger. It read well and was wrong on 12 of the 18 boards, and two of three viewers doubted it. A friendly sentence that is false is worse than none, so that round was not counted. The page now works the danger out from the position itself, and a test holds the sentence to what is really on the board.',
     outcome:

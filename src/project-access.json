@@ -116,8 +116,8 @@
     "kind": "web",
     "label": "Web application",
     "status": "Public demo link available.",
-    "environment": "Modern browser",
-    "instructions": "npm run dev -- --host 127.0.0.1 --port 4117",
+    "environment": "Modern browser, Windows, Linux",
+    "instructions": "Play it in the browser, or download it for Windows and Linux on itch.io, where one scene is a free demo.",
     "sourceUrl": "",
     "sourceStatus": "Private source; no public source download.",
     "images": [

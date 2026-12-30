@@ -180,6 +180,7 @@
       "runtimeTargets": ["web", "windows", "linux"],
       "testing": ["cargo test"]
     },
+    "git": { "lastCommitDate": "2026-12-30T20:42:32+02:00" },
     "trailers": [],
     "videos": []
   },
