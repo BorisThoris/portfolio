@@ -11,7 +11,11 @@ const base = process.env.SITE_URL ?? "http://127.0.0.1:4176";
 const server = process.env.SITE_URL ? null : await preview({ preview: { port: 4176, host: "127.0.0.1", strictPort: true } });
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL, args: (process.env.BROWSER_ARGS ?? "").split(" ").filter(Boolean) });
 const problems = [];
-const check = async (name, run) => { try { await run(); console.log(`ok    ${name}`); } catch (error) { problems.push(name); console.log(`FAIL  ${name}\n      ${String(error.message).split("\n").slice(0, 6).join("\n      ")}`); } };
+const run = async (name, run) => { try { await run(); console.log(`ok    ${name}`); } catch (error) { problems.push(name); console.log(`FAIL  ${name}\n      ${String(error.message).split("\n").slice(0, 6).join("\n      ")}`); } };
+// Checks that only look at a page share the browser, four at a time. Those that measure time
+// or motion run alone afterwards, so a busy neighbour cannot change their answer.
+const together = [], alone = [];
+const check = (name, body) => void together.push([name, body]), timed = (name, body) => void alone.push([name, body]);
 const open = async (path, { width = 1440, height = 900, sky, ...options } = {}) => {
   const context = await browser.newContext({ viewport: { width, height }, isMobile: width < 700, hasTouch: width < 700, ...options });
   if (sky) await context.addInitScript((value) => localStorage.setItem("sky", value), sky);
@@ -32,7 +36,7 @@ const excluded = new Set(JSON.parse(await fs.readFile("src/repo-analysis.json", 
 const slugs = all.filter((slug) => !excluded.has(slug));
 
 for (const [width, height, sky] of [[390, 844, "night"], [768, 1024, "day"], [1440, 900, "day"], [1440, 900, "night"], [1920, 1080, "dusk"]])
-  await check(`home at ${width} by ${sky}`, async () => {
+  check(`home at ${width} by ${sky}`, async () => {
     const { page, errors, close } = await open("/", { width, height, sky, reducedMotion: "reduce" });
     await walk(page);
     assert.ok(await sideways(page) <= 0, `scrolls ${await sideways(page)}px sideways`);
@@ -45,7 +49,7 @@ for (const [width, height, sky] of [[390, 844, "night"], [768, 1024, "day"], [14
     await close();
   });
 
-await check(`all ${slugs.length} project pages, on a phone and a desktop`, async () => {
+check(`all ${slugs.length} project pages, on a phone and a desktop`, async () => {
   const queue = slugs.flatMap((slug) => [[slug, 390], [slug, 1440]]), faults = [];
   await Promise.all(Array.from({ length: 4 }, async () => {
     for (let job; (job = queue.shift());) {
@@ -61,9 +65,9 @@ await check(`all ${slugs.length} project pages, on a phone and a desktop`, async
   assert.deepEqual(faults, []);
 });
 for (const path of ["/projects/voicedrift", "/projects/dynamic-damage", "/projects/bbeats", "/projects/weighted-draw-engine", "/projects/boris-rep", "/projects/helloword", "/cv-print", "/no-such-room"])
-  await check(`accessibility of ${path}`, async () => { const { page, close } = await open(path, { sky: "day", reducedMotion: "reduce" }); await page.waitForTimeout(400); await axe(page); await close(); });
+  check(`accessibility of ${path}`, async () => { const { page, close } = await open(path, { sky: "day", reducedMotion: "reduce" }); await page.waitForTimeout(400); await axe(page); await close(); });
 
-await check("every room paints, and a press or a key changes it", async () => {
+check("every room paints, and a press or a key changes it", async () => {
   const { page, close } = await open("/", { reducedMotion: "reduce" });
   const views = page.locator(".rooms .pixel-view button"), switches = page.locator(".rooms .picture__switch");
   assert.equal(await page.locator(".rooms .picture img").count(), 11);
@@ -82,13 +86,13 @@ await check("every room paints, and a press or a key changes it", async () => {
   }
   await close();
 });
-await check("screenshots arrive in cells and end sharp", async () => {
+timed("screenshots arrive in cells and end sharp", async () => {
   const { page, close } = await open("/");
   await page.locator("#projects").evaluate((node) => node.scrollIntoView());
   await page.waitForFunction(() => { const first = document.querySelector(".rooms .picture"); return first.querySelector("img").naturalWidth > 1000 && first.querySelector("canvas").hidden; }, null, { timeout: 5000 });
   await close();
 });
-await check("held motion is held, and the switch lets it go", async () => {
+timed("held motion is held, and the switch lets it go", async () => {
   const { page, close } = await open("/", { reducedMotion: "reduce" });
   const roof = () => page.locator(".roof > canvas").evaluate((canvas) => canvas.toDataURL());
   const first = await roof(); await page.waitForTimeout(500);
@@ -97,7 +101,7 @@ await check("held motion is held, and the switch lets it go", async () => {
   assert.notEqual(await roof(), first);
   await close();
 });
-await check("search, filters, lift, menu and deep links work", async () => {
+check("search, filters, lift, menu and deep links work", async () => {
   const { page, close } = await open("/", { reducedMotion: "reduce" });
   await page.getByLabel("Search projects").fill("babylon");
   await page.waitForFunction(() => document.querySelectorAll("#everything .windows li").length === 1);
@@ -118,9 +122,9 @@ await check("search, filters, lift, menu and deep links work", async () => {
   assert.ok(Math.abs(await phone.page.locator("#work").evaluate((node) => node.getBoundingClientRect().top)) < 120);
   await phone.close();
   const old = await open("/projects/voxshift");
-  await old.page.waitForURL("**/projects/voicedrift"); await old.close();
+  await old.page.waitForURL(/\/projects\/voicedrift\/?$/); await old.close();
 });
-await check("painting costs under 8 ms a frame on the roof and among the rooms", async () => {
+timed("painting costs under 8 ms a frame on the roof and among the rooms", async () => {
   const { page, close } = await open("/");
   await page.waitForTimeout(4000);
   for (const button of await page.locator(".rooms .picture__switch").all()) await button.click();
@@ -135,6 +139,9 @@ await check("painting costs under 8 ms a frame on the roof and among the rooms",
   }
   await close();
 });
+
+await Promise.all(Array.from({ length: 4 }, async () => { for (let job; (job = together.shift());) await run(...job); }));
+for (const job of alone) await run(...job);
 
 await browser.close();
 if (server) await new Promise((done) => server.httpServer.close(done));
