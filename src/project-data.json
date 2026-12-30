@@ -1,9 +1,9 @@
 [
   {
     "slug": "vyb-chess",
-    "title": "Живият ум",
-    "subtitle": "An interactive chess book in Bulgarian",
-    "description": "A Bulgarian interactive chess book for the browser and the desktop: six parts and 29 reading units of the manuscript, 351 board figures you can step through move by move, and selected positions turned into decision laboratories where you try the move before the author explains it.",
+    "title": "The Living Mind",
+    "subtitle": "Real chess moments told as a living manga",
+    "description": "Eighteen real chess moments from the book “The Living Mind” by Vladimir Bostandzhiev, drawn as a black, white and red manga. You meet the players, watch the game in panels, then the clock stops and the deciding move is yours; afterwards the board shows what it wins or loses. In Bulgarian and English.",
     "repoPath": "C:\\Users\\Gaming PC\\Desktop\\Repos\\VYB-Chess",
     "localUrl": "http://127.0.0.1:4117/",
     "deploymentUrl": "https://vyb-chess.pages.dev/",
@@ -949,7 +949,7 @@
     "slug": "last-levee",
     "title": "Last Levee",
     "subtitle": "Hold the coast against a storm surge, one sandbag at a time",
-    "description": "A storm-surge defence game with a sandbox underneath: a campaign of eight storms, generated coasts in endless mode, a daily storm and an archive of real surge heights with sourced notes. Which wall fails, and how, depends on the soil it stands on; bots replay every storm to keep the balance honest, and a test makes sure a storm left to play itself never earns full marks.",
+    "description": "A flood-defence game on a hand-drawn chart. Look over the island, raise walls, sandbags and plants where the sea will come in, then call the storm and see which homes stay dry. Missions, six storms, free play, hard modes, an editor and a co-op mode.",
     "repoName": "last-levee",
     "localUrl": "",
     "deploymentUrl": "https://last-levee.pages.dev/",

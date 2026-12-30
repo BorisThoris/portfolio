@@ -155,18 +155,7 @@
     "videos": []
   },
   "bbeats": {
-    "trailers": [
-      {
-        "id": "tour",
-        "title": "BBeats: actual starter-pattern playback and audio",
-        "url": "/project-shots/bbeats/verified/tour.mp4",
-        "poster": "/project-shots/bbeats/verified/tour.png",
-        "width": 1440,
-        "height": 900,
-        "duration": 20,
-        "orientation": "landscape"
-      }
-    ],
+    "trailers": [],
     "videos": []
   },
   "cat-world": {
@@ -185,46 +174,11 @@
     "videos": []
   },
   "vyb-chess": {
-    "trailers": [
-      {
-        "id": "showcase-bg",
-        "title": "Showcase: the book on phone, tablet and desktop",
-        "url": "/project-shots/vyb-chess/verified/showcase-bg.mp4",
-        "poster": "/project-shots/vyb-chess/verified/showcase-bg.jpg",
-        "width": 1080,
-        "height": 1920,
-        "duration": 23.51,
-        "orientation": "portrait",
-        "builtAt": "2026-09-27T17:27:51.992Z"
-      },
-      {
-        "id": "teaser-bg",
-        "title": "Teaser: the narrator reads the book",
-        "url": "/project-shots/vyb-chess/verified/teaser-bg.mp4",
-        "poster": "/project-shots/vyb-chess/verified/teaser-bg.jpg",
-        "width": 1080,
-        "height": 1920,
-        "duration": 21.01,
-        "orientation": "portrait",
-        "builtAt": "2026-09-27T17:28:14.688Z"
-      }
-    ],
+    "trailers": [],
     "videos": []
   },
   "memory-dungeon": {
-    "trailers": [
-      {
-        "id": "reel",
-        "title": "Remember this. Find its pair. Break the chain.",
-        "url": "/project-shots/memory-dungeon/verified/reel.mp4",
-        "poster": "/project-shots/memory-dungeon/verified/reel.jpg",
-        "width": 1080,
-        "height": 1920,
-        "duration": 10.01,
-        "orientation": "portrait",
-        "builtAt": "2026-09-25T11:03:00.214Z"
-      }
-    ],
+    "trailers": [],
     "videos": []
   },
   "cross-repo-libs": {
@@ -276,19 +230,7 @@
     "videos": []
   },
   "threejs-gem-dungeon-editor": {
-    "trailers": [
-      {
-        "id": "run",
-        "title": "Gem Dungeon: the first gallery",
-        "url": "/project-shots/threejs-gem-dungeon-editor/verified/run.mp4",
-        "poster": "/project-shots/threejs-gem-dungeon-editor/verified/run.jpg",
-        "width": 1280,
-        "height": 720,
-        "duration": 24,
-        "orientation": "landscape",
-        "builtAt": "2026-09-27T12:45:33.797Z"
-      }
-    ],
+    "trailers": [],
     "videos": []
   },
   "user-hub-admin": {

@@ -146,6 +146,11 @@ if (write) {
 
 // ------------------------------------------------------------------ mapping
 
+// Hoisted reader: the mapping below runs while the module is still loading.
+function curatedText(slug) {
+  return readJson(path.join(portfolioRoot, 'src', 'project-text.json'))?.[slug];
+}
+
 function projectRecordFrom({ entry, meta }) {
   const identity = meta.identity ?? {};
   const runtime = meta.runtime ?? {};
@@ -173,6 +178,8 @@ function projectRecordFrom({ entry, meta }) {
     screenshot: meta.media?.primary?.startsWith('/')
       ? meta.media.primary
       : (publicFileExists('/project-shots/' + identity.slug + '/latest/card.jpg') ? '/project-shots/' + identity.slug + '/latest/card.jpg' : undefined),
+    // Texts the portfolio words itself while a repo's own metadata lags behind its app.
+    ...curatedText(identity.slug),
     tags: identity.tags,
     accent: identity.accent
   });

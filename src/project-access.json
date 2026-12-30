@@ -7,8 +7,31 @@
     "instructions": "python -m http.server 8765  (then /game/)",
     "sourceUrl": "",
     "sourceStatus": "Private source; no public source download.",
-    "images": [],
-    "videos": []
+    "images": [
+      {
+        "profile": "desktop",
+        "path": "/shots/bobball/play.webp",
+        "caption": "Throwing at Bob outside the National Palace of Culture",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/bobball/bob.webp",
+        "caption": "This is Bob",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/bobball/menu.webp",
+        "caption": "The menu and the top five",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "videos": [],
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "bbeats": {
     "kind": "web",
@@ -18,8 +41,31 @@
     "instructions": "yarn dev --host 127.0.0.1 --port 4101",
     "sourceUrl": "",
     "sourceStatus": "Private source; no public source download.",
-    "images": [],
-    "videos": []
+    "images": [
+      {
+        "profile": "desktop",
+        "path": "/shots/bbeats/arrange.webp",
+        "caption": "Arranging the Moonlight Sonata",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/bbeats/mix.webp",
+        "caption": "The mixer",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/bbeats/pads.webp",
+        "caption": "Pads under the arrangement",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "videos": [],
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "portfolio": {
     "kind": "web",
@@ -40,8 +86,31 @@
     "instructions": "yarn dev --host 127.0.0.1 --port 4116",
     "sourceUrl": "https://github.com/BorisThoris/threejs-gem-dungeon-editor-live",
     "sourceStatus": "Public repository",
-    "images": [],
-    "videos": []
+    "images": [
+      {
+        "profile": "desktop",
+        "path": "/shots/threejs-gem-dungeon-editor/yard.webp",
+        "caption": "The Yard, before the descent",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/threejs-gem-dungeon-editor/characters.webp",
+        "caption": "Who goes down?",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/threejs-gem-dungeon-editor/menu.webp",
+        "caption": "The title screen",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "videos": [],
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "vyb-chess": {
     "kind": "web",
@@ -51,8 +120,38 @@
     "instructions": "npm run dev -- --host 127.0.0.1 --port 4117",
     "sourceUrl": "",
     "sourceStatus": "Private source; no public source download.",
-    "images": [],
-    "videos": []
+    "images": [
+      {
+        "profile": "desktop",
+        "path": "/shots/vyb-chess/decision.webp",
+        "caption": "Your move: Taimanov against Fischer, 1971",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/vyb-chess/players.webp",
+        "caption": "Meet the players",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/vyb-chess/story.webp",
+        "caption": "The game told in pictures",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/vyb-chess/menu.webp",
+        "caption": "The Living Mind",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "videos": [],
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "hosted-failover": {
     "kind": "native",
@@ -83,8 +182,31 @@
     "instructions": "yarn dev:renderer --host 127.0.0.1 --port 4102",
     "sourceUrl": "https://github.com/BorisThoris/memory-dungeon",
     "sourceStatus": "Public repository",
-    "images": [],
-    "videos": []
+    "images": [
+      {
+        "profile": "desktop",
+        "path": "/shots/memory-dungeon/board.webp",
+        "caption": "Memorise the board",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/memory-dungeon/runs.webp",
+        "caption": "Choosing a run",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/memory-dungeon/menu.webp",
+        "caption": "The title page",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "videos": [],
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "pedal-rush": {
     "kind": "web",
@@ -194,8 +316,17 @@
     "instructions": "node scripts/serve-demo.cjs dist 4511",
     "sourceUrl": "https://github.com/BorisThoris/runner-score-arcade",
     "sourceStatus": "Public repository",
-    "images": [],
-    "videos": []
+    "images": [
+      {
+        "profile": "desktop",
+        "path": "/shots/runner-score-arcade/run.webp",
+        "caption": "A run in progress",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "videos": [],
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "roam-rental-dashboard": {
     "kind": "web",
@@ -227,8 +358,24 @@
     "instructions": "npm run preview -- --host 127.0.0.1 --port 26110",
     "sourceUrl": "https://github.com/BorisThoris/gem-dungeon",
     "sourceStatus": "Public repository",
-    "images": [],
-    "videos": []
+    "images": [
+      {
+        "profile": "desktop",
+        "path": "/shots/gem-dungeon/explore.webp",
+        "caption": "The Arrival Chamber",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/gem-dungeon/start.webp",
+        "caption": "The start screen",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "videos": [],
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "skyfall": {
     "kind": "web",
@@ -849,28 +996,35 @@
     "images": [
       {
         "profile": "desktop",
-        "path": "/project-shots/skillball/stable/card.jpg",
-        "caption": "SkillBall practice run, live build",
+        "path": "/shots/skillball/line-up.webp",
+        "caption": "The line-up before a match",
         "width": 1600,
         "height": 900
       },
       {
-        "profile": "mobile",
-        "path": "/project-shots/skillball/stable/mobile.jpg",
-        "caption": "SkillBall practice run, mobile",
-        "width": 860,
-        "height": 1864
+        "profile": "desktop",
+        "path": "/shots/skillball/arena.webp",
+        "caption": "Deathmatch in Eightball Run",
+        "width": 1600,
+        "height": 900
       },
       {
-        "profile": "gameplay",
-        "path": "/project-shots/skillball/welcome.jpg",
-        "caption": "First-match onboarding: fire down, fly up",
-        "width": 1280,
-        "height": 720
+        "profile": "desktop",
+        "path": "/shots/skillball/practice.webp",
+        "caption": "The practice yard",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/skillball/menu.webp",
+        "caption": "Choosing an arena",
+        "width": 1600,
+        "height": 900
       }
     ],
     "videos": [],
-    "captureNote": "Captured from the live build on 11 November 2026."
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "marketcheck": {
     "kind": "web",
@@ -1156,21 +1310,35 @@
     "images": [
       {
         "profile": "desktop",
-        "path": "/project-shots/ringer3d/stable/card.jpg",
-        "caption": "Ringer 3D main menu, desktop",
+        "path": "/shots/ringer3d/match.webp",
+        "caption": "A match in the cul-de-sac",
         "width": 1600,
         "height": 900
       },
       {
-        "profile": "mobile",
-        "path": "/project-shots/ringer3d/stable/mobile.jpg",
-        "caption": "Ringer 3D main menu, mobile",
-        "width": 860,
-        "height": 1864
+        "profile": "desktop",
+        "path": "/shots/ringer3d/turn.webp",
+        "caption": "The bot's turn",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/ringer3d/setup.webp",
+        "caption": "Setting up a quick match",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/ringer3d/menu.webp",
+        "caption": "The desk",
+        "width": 1600,
+        "height": 900
       }
     ],
     "videos": [],
-    "captureNote": "Captured from the public deployment."
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "last-levee": {
     "kind": "web",
@@ -1183,21 +1351,28 @@
     "images": [
       {
         "profile": "desktop",
-        "path": "/project-shots/last-levee/stable/card.jpg",
-        "caption": "Last Levee, first storm, desktop",
+        "path": "/shots/last-levee/island.webp",
+        "caption": "The island before the surge",
         "width": 1600,
         "height": 900
       },
       {
-        "profile": "mobile",
-        "path": "/project-shots/last-levee/stable/mobile.jpg",
-        "caption": "Last Levee, first storm, mobile",
-        "width": 860,
-        "height": 1864
+        "profile": "desktop",
+        "path": "/shots/last-levee/storm.webp",
+        "caption": "A storm coming ashore",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "profile": "desktop",
+        "path": "/shots/last-levee/menu.webp",
+        "caption": "The chart table",
+        "width": 1600,
+        "height": 900
       }
     ],
     "videos": [],
-    "captureNote": "Captured from the public deployment."
+    "captureNote": "Captured from the live build on 30 December 2026."
   },
   "bostan": {
     "kind": "web",
@@ -1210,20 +1385,13 @@
     "images": [
       {
         "profile": "desktop",
-        "path": "/project-shots/bostan/stable/card.jpg",
-        "caption": "Bostan home page, desktop",
+        "path": "/shots/bostan/home.webp",
+        "caption": "The storefront",
         "width": 1600,
         "height": 900
-      },
-      {
-        "profile": "mobile",
-        "path": "/project-shots/bostan/stable/mobile.jpg",
-        "caption": "Bostan home page, mobile",
-        "width": 860,
-        "height": 1864
       }
     ],
     "videos": [],
-    "captureNote": "Captured from the live site."
+    "captureNote": "Captured from the live build on 30 December 2026."
   }
 }

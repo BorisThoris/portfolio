@@ -1,10 +1,10 @@
 {
   "_note": "The best picture of each project, chosen by eye on 2026-12-30. Rooms, cards, tiles and link previews use it first; a project's own video player keeps its trailer poster. Pictures in /rooms are real captures of the running app. Paths are under public/.",
   "cross-repo-libs": "/project-shots/cross-repo-libs/stable/card.jpg",
-  "runner-score-arcade": "/project-shots/runner-score-arcade/stable/card.jpg",
+  "runner-score-arcade": "/shots/runner-score-arcade/run.webp",
   "cat-world": "/project-shots/cat-world/stable/card.jpg",
   "flowforge-configurator": "/project-shots/flowforge-configurator/cover.jpg",
-  "gem-dungeon": "/project-shots/gem-dungeon/cover.jpg",
+  "gem-dungeon": "/shots/gem-dungeon/explore.webp",
   "skyfall": "/project-shots/skyfall/cover.jpg",
   "roam-rental-dashboard": "/project-shots/roam-rental-dashboard/cover.jpg",
   "user-hub-admin": "/project-shots/user-hub-admin/cover.jpg",
