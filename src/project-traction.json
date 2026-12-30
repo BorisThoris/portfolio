@@ -6,7 +6,7 @@
     "lede": "Since October I have been releasing PC game mods: real crash damage and first-person cameras for games from the 2000s. These are the counts so far, from the platforms themselves.",
     "stats": [
       {
-        "value": "1,930",
+        "value": "1,932",
         "label": "downloads on Nexus Mods across 14 mods",
         "source": {
           "type": "nexus",
@@ -16,7 +16,7 @@
         "template": "downloads on Nexus Mods across {count} mods",
         "counts": {
           "value": {
-            "value": 1930,
+            "value": 1932,
             "count": 14,
             "checked": "2026-12-30"
           }
@@ -50,9 +50,9 @@
         },
         "counts": {
           "value": {
-            "value": 12839,
+            "value": 12841,
             "known": {
-              "4-6-hNEtwwQ": 778,
+              "4-6-hNEtwwQ": 780,
               "ep-ievKrJcE": 647,
               "0dDv0iSMMjE": 1555,
               "ijG2ohXj3T4": 2343,
@@ -127,7 +127,7 @@
               "Qp4JDLhMqMY": 241,
               "vl4XPBBqNJg": 85,
               "f4ybf2GEgg0": 517,
-              "wQDzSIXS6dQ": 479,
+              "wQDzSIXS6dQ": 478,
               "IbHu8QyKk50": 639,
               "AcGCILLjmHw": 61,
               "aTrv7TXHufw": 982,
@@ -266,9 +266,9 @@
           },
           "counts": {
             "value": {
-              "value": 8478,
+              "value": 8480,
               "known": {
-                "4-6-hNEtwwQ": 778,
+                "4-6-hNEtwwQ": 780,
                 "ep-ievKrJcE": 647,
                 "0dDv0iSMMjE": 1555,
                 "ijG2ohXj3T4": 2343,
@@ -334,7 +334,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -659,7 +659,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -720,7 +720,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -825,10 +825,10 @@
       "headlineUnit": "upvotes on r/driver"
     },
     "gta-sa-mod": {
-      "headline": "477 Nexus downloads",
+      "headline": "479 Nexus downloads",
       "stats": [
         {
-          "value": "477",
+          "value": "479",
           "label": "Nexus downloads of Personal Fleet",
           "url": "https://www.nexusmods.com/gtasanandreas/mods/3106",
           "source": {
@@ -844,7 +844,7 @@
           },
           "counts": {
             "value": {
-              "value": 477,
+              "value": 479,
               "count": 1,
               "checked": "2026-12-30"
             }
@@ -1019,7 +1019,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -1129,7 +1129,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -1329,7 +1329,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -1441,7 +1441,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -1645,7 +1645,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
@@ -1740,7 +1740,7 @@
                 "Qp4JDLhMqMY": 241,
                 "vl4XPBBqNJg": 85,
                 "f4ybf2GEgg0": 517,
-                "wQDzSIXS6dQ": 479,
+                "wQDzSIXS6dQ": 478,
                 "IbHu8QyKk50": 639,
                 "AcGCILLjmHw": 61,
                 "aTrv7TXHufw": 982,
