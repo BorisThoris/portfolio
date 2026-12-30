@@ -78,9 +78,9 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: 'vyb-chess-reader',
     title: 'A reading app that scrolled at 7 frames a second',
-    kicker: 'Main-thread work and a browser race in an interactive chess book',
+    kicker: 'Main-thread work and a browser race in the first edition of The Living Mind',
     problem:
-      'Живият ум is a chess book you read and play through in the browser, and it remembers your reading position. On a slow device continuous scrolling ran at 7 frames a second, and after a reload the restored page would sit still on your line, then jump about 300 pixels on its own.',
+      'This is about the first edition of The Living Mind (Живият ум), before it became the manga: a chess book in React that you read and played through in the browser, and that remembered your reading position. On a slow device continuous scrolling ran at 7 frames a second, and after a reload the restored page would sit still on your line, then jump about 300 pixels on its own.',
     approach:
       'The jitter came from saving the reading position on every scrolled frame: each one built a fresh location object, put it in React state and wrote localStorage synchronously, re-rendering the whole section and blocking the main thread sixty times a second. The exact position now lives in a ref, state only changes on a new block or a 5% move within one, and storage is written when scrolling rests, when the page hides and on entering a section. Figures take their size from the content manifest, so a loading image no longer shifts the page.',
     hardPart:

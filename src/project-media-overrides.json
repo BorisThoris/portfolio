@@ -174,6 +174,12 @@
     "videos": []
   },
   "vyb-chess": {
+    "stack": {
+      "framework": "wgpu",
+      "language": "Rust",
+      "runtimeTargets": ["web", "windows", "linux"],
+      "testing": ["cargo test"]
+    },
     "trailers": [],
     "videos": []
   },

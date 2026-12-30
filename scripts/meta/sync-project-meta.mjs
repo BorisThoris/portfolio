@@ -178,10 +178,10 @@ function projectRecordFrom({ entry, meta }) {
     screenshot: meta.media?.primary?.startsWith('/')
       ? meta.media.primary
       : (publicFileExists('/project-shots/' + identity.slug + '/latest/card.jpg') ? '/project-shots/' + identity.slug + '/latest/card.jpg' : undefined),
-    // Texts the portfolio words itself while a repo's own metadata lags behind its app.
-    ...curatedText(identity.slug),
     tags: identity.tags,
-    accent: identity.accent
+    accent: identity.accent,
+    // Texts and tags the portfolio words itself while a repo's own metadata lags behind its app.
+    ...curatedText(identity.slug)
   });
 }
 

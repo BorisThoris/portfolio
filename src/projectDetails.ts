@@ -4,7 +4,7 @@ import type { ProjectDetails } from "./projects";
 import { getProjectAccess } from "./projectAccess";
 const detailsBySlug = projectDetails as Record<string, ProjectDetails>;
 export function getProjectDetails(slug: string): ProjectDetails | undefined {
-  // Curated, verified clips are owned by the portfolio; repository metadata syncs cannot replace them.
+  // Curated, verified clips and stacks are owned by the portfolio; repository metadata syncs cannot replace them.
   const override = (mediaOverrides as Record<string, Partial<ProjectDetails>>)[slug];
   const details = override ? { ...detailsBySlug[slug], ...override, slug } : detailsBySlug[slug];
   const access = getProjectAccess(slug);
