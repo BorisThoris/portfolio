@@ -72,7 +72,7 @@
     "polishScore": 80,
     "uniquenessScore": 86,
     "maintenanceScore": 74,
-    "analysisNotes": "The Steam-demo gem run: title screen, seeded runs, pursuers and counterplay, controller and touch input; deployed from main.",
+    "analysisNotes": "A ground-up Rust rewrite as a Doom-style 2.5D pixel FPS: creatures and props posed from code and drawn pixel by pixel on the GPU, screens that pour into one another, generated floors, synthesised sound; native and WebAssembly from one codebase, deployed from main.",
     "showcaseOrder": 4
   },
   {
