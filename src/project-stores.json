@@ -17,7 +17,7 @@
     "curators": 2,
     "updates": 5,
     "workshopItems": 12,
-    "workshopSubscriptions": 84
+    "workshopSubscriptions": 86
    },
    "latest": {
     "title": "1.6.1: Your voice is a desktop pet now",
@@ -28,6 +28,21 @@
   }
  ],
  "itch": [
+  {
+   "key": "block-41",
+   "id": "5860913",
+   "title": "Block 41 (pilot)",
+   "url": "https://boristhoris.itch.io/block-41",
+   "price": "$2.99",
+   "fullPrice": null,
+   "discount": 0,
+   "figures": {
+    "rating": null,
+    "ratings": 0
+   },
+   "checked": "2026-12-31",
+   "project": null
+  },
   {
    "key": "la-frontend-gta-san-andreas",
    "id": "5289507",
@@ -258,7 +273,11 @@
     "curators": 2,
     "updates": 5,
     "workshopItems": 12,
-    "workshopSubscriptions": 84
+    "workshopSubscriptions": 86
+   },
+   "itch:block-41": {
+    "rating": null,
+    "ratings": 0
    },
    "itch:la-frontend-gta-san-andreas": {
     "rating": null,
