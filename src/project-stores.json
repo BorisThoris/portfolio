@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "steam": [
   {
    "key": "5664040",
@@ -17,13 +17,13 @@
     "curators": 2,
     "updates": 5,
     "workshopItems": 12,
-    "workshopSubscriptions": 86
+    "workshopSubscriptions": 87
    },
    "latest": {
     "title": "1.6.1: Your voice is a desktop pet now",
     "date": "2026-12-30"
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "voicedrift"
   }
  ],
@@ -40,7 +40,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": null
   },
   {
@@ -55,7 +55,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "gta-sa-mod"
   },
   {
@@ -70,7 +70,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "ringer3d"
   },
   {
@@ -85,7 +85,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "dynamic-damage"
   },
   {
@@ -100,7 +100,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "first-person-mods"
   },
   {
@@ -115,7 +115,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "voicedrift"
   },
   {
@@ -130,7 +130,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "gta-sa-mod"
   },
   {
@@ -145,7 +145,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "vyb-chess"
   },
   {
@@ -160,7 +160,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "bobball"
   },
   {
@@ -175,7 +175,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "bbeats"
   },
   {
@@ -190,7 +190,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "memory-dungeon"
   },
   {
@@ -205,7 +205,7 @@
     "rating": null,
     "ratings": 0
    },
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "project": "skillball"
   }
  ],
@@ -274,6 +274,65 @@
     "updates": 5,
     "workshopItems": 12,
     "workshopSubscriptions": 86
+   },
+   "itch:block-41": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:la-frontend-gta-san-andreas": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:ringer-3d": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:nfsmw-dynamic-damage": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:shar-first-person": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:voicedrift": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:personal-fleet": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:zhiviyat-um": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:bob-ball": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:bbeats": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:memory-dungeon": {
+    "rating": null,
+    "ratings": 0
+   },
+   "itch:skillball": {
+    "rating": null,
+    "ratings": 0
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "steam:5664040": {
+    "reviews": 0,
+    "positive": 0,
+    "curators": 2,
+    "updates": 5,
+    "workshopItems": 12,
+    "workshopSubscriptions": 87
    },
    "itch:block-41": {
     "rating": null,
